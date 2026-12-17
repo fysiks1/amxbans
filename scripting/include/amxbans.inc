@@ -105,7 +105,25 @@ new Handle:g_SqlX;
 new g_dbPrefix[32];
 
 new Float:kick_delay = 10.0; //motd_delay from DB
-#define TASKID_DELAYED_KICK 1000
+#define TASKID_DELAYED_KICK 200
+
+stock schedule_delayed_kick(player, Float:delay)
+{
+	if (!is_user_connected(player))
+		return PLUGIN_HANDLED;
+
+	new userid = get_user_userid(player);
+	if (!userid)
+		return PLUGIN_HANDLED;
+
+	new taskid = player + TASKID_DELAYED_KICK;
+	new data[1];
+	data[0] = userid;
+
+	remove_task(taskid);
+	set_task(delay, "delayed_kick", taskid, data, sizeof(data));
+	return PLUGIN_HANDLED;
+}
 
 /*****************************/
 
@@ -426,13 +444,7 @@ public check_player_(failstate, Handle:query, error[], errnum, data[], size) {
 		
 		add_kick_to_db(bid)
 		
-		new userid = get_user_userid(id);
-		if (userid)
-		{
-			new taskid = userid + TASKID_DELAYED_KICK;
-			remove_task(taskid);
-			set_task(3.5, "delayed_kick", taskid);
-		}
+		schedule_delayed_kick(id, 3.5);
 
 		return PLUGIN_HANDLED
 	} else {
@@ -1904,13 +1916,7 @@ public _select_amxbans_motd(failstate, Handle:query, error[], errnum, data[], si
 		log_amx("[AMXBans cmdBan function 6.1] select_motd without result: %d, Bid: %d", player, bid)
 		
 		if(player && is_user_connected(player)) {
-			new userid = get_user_userid(player);
-			if (userid)
-			{
-				new taskid = userid + TASKID_DELAYED_KICK;
-				remove_task(taskid);
-				set_task(kick_delay, "delayed_kick", taskid);
-			}
+			schedule_delayed_kick(player, kick_delay);
 		}
 		return PLUGIN_HANDLED
 		//copy(amxban_motd_url,256, "0")	
@@ -2033,13 +2039,7 @@ public _select_amxbans_motd(failstate, Handle:query, error[], errnum, data[], si
 			//add(motdTitle,255,PLUGINVERSION,0)
 			show_motd(player, msg, motdTitle)
 			
-			new userid = get_user_userid(player);
-			if (userid)
-			{
-				new taskid = userid + TASKID_DELAYED_KICK;
-				remove_task(taskid);
-				set_task(kick_delay, "delayed_kick", taskid);
-			}
+			schedule_delayed_kick(player, kick_delay);
 		}
 	} else { /* The player was not found in server */
 		if (serverCmd)
