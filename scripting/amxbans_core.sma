@@ -285,6 +285,8 @@ public adminSql()
 	new table[32], error[128], errno
 	AdminCount = 0;
 	admins_flush();
+	ArrayClear(g_AdminNick);
+	ArrayClear(g_AdminUseStaticBantime);
 	
 	SQL_SetAffinity("mysql")
 	info = SQL_MakeStdTuple()
@@ -332,9 +334,6 @@ public adminSql()
 		}
 		return PLUGIN_HANDLED
 	}
-	
-	ArrayClear(g_AdminNick)
-	ArrayClear(g_AdminUseStaticBantime)
 	
 	new Handle:query
 	
