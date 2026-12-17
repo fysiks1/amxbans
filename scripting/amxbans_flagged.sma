@@ -53,40 +53,79 @@ public plugin_init() {
 	AMXBansChatInit()
 	register_dictionary("amxbans.txt")
 }
-public amxbans_player_flagged(id,sec_left,reas[]) {
-		
-	if(!is_user_connected(id)) return PLUGIN_HANDLED
-	if(sec_left) {
-		flagged_end[id]=get_systime()+sec_left
-	} else {
-		flagged_end[id]=-1 //permanent
-	}
-	
-	get_user_authid(id,authid[id],sizeof(authid[]))
-	get_user_ip(id,ip[id],sizeof(ip[]))
-	copy(reason[id],sizeof(reason[]),reas)
-	
-	set_task(10.0,"announce",id)
-	return PLUGIN_HANDLED
-}
-public amxbans_player_unflagged(id) {
-	if(task_exists(id)) remove_task(id)
-}
-public announce(id) {
-	new name[32]
-	get_user_name(id,name,sizeof(name))
+public amxbans_player_flagged(id, sec_left, reas[])
+{
+	if (!is_user_connected(id))
+		return PLUGIN_HANDLED;
 
-	//only show msg to admins with ADMIN_CHAT
-	for(new i=1;i<=g_maxplayers;i++) {
-		if(!is_user_connected(i)) continue
-		if(get_user_flags(i) & ADMIN_CHAT)
-			AMXBansChat(i, "^3%L", LANG_PLAYER, "FLAGGED_PLAYER",name,authid[id],reason[id])
+	// Replace any pending announcement when a flag is refreshed.
+	if (task_exists(id))
+		remove_task(id);
+
+	if (sec_left > 0)
+		flagged_end[id] = get_systime() + sec_left;
+	else
+		flagged_end[id] = -1; // Permanent flag.
+
+	get_user_authid(id, authid[id], charsmax(authid[]));
+	get_user_ip(id, ip[id], charsmax(ip[]), 1);
+	copy(reason[id], charsmax(reason[]), reas);
+
+	set_task(10.0, "announce", id);
+	return PLUGIN_HANDLED;
+}
+
+public amxbans_player_unflagged(id)
+{
+	if (task_exists(id))
+		remove_task(id);
+
+	flagged_end[id] = 0;
+	authid[id][0] = '^0';
+	ip[id][0] = '^0';
+	reason[id][0] = '^0';
+	return PLUGIN_HANDLED;
+}
+
+public announce(id)
+{
+	if (!is_user_connected(id))
+		return PLUGIN_HANDLED;
+
+	// Stop announcements when a timed flag has expired.
+	if (flagged_end[id] > 0 && flagged_end[id] <= get_systime())
+	{
+		flagged_end[id] = 0;
+		return PLUGIN_HANDLED;
 	}
 
-	// repeat every minute while a timed flag is still running (permanent flags: flagged_end == -1)
-	if(flagged_end[id] > 0 && flagged_end[id] > get_systime())
-		set_task(60.0,"announce",id)
+	new name[32];
+	get_user_name(id, name, charsmax(name));
+
+	// Only show messages to admins with ADMIN_CHAT.
+	for (new i = 1; i <= g_maxplayers; i++)
+	{
+		if (!is_user_connected(i))
+			continue;
+
+		if (get_user_flags(i) & ADMIN_CHAT)
+			AMXBansChat(i, "^3%L", LANG_PLAYER, "FLAGGED_PLAYER", name, authid[id], reason[id]);
+	}
+
+	// Repeat for both permanent and still-active timed flags.
+	if (flagged_end[id] == -1 || flagged_end[id] > get_systime())
+		set_task(60.0, "announce", id);
+
+	return PLUGIN_HANDLED;
 }
-public client_disconnect(id) {
-	if(task_exists(id)) remove_task(id)
+
+public client_disconnect(id)
+{
+	if (task_exists(id))
+		remove_task(id);
+
+	flagged_end[id] = 0;
+	authid[id][0] = '^0';
+	ip[id][0] = '^0';
+	reason[id][0] = '^0';
 }
