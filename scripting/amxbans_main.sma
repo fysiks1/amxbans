@@ -168,9 +168,9 @@ public sql_init()
 }
 
 //////////////////////////////////////////////////////////////////
-public delayed_kick(task_id)
+public delayed_kick(data[])
 {
-	new userid = task_id - TASKID_DELAYED_KICK;
+	new userid = data[0];
 	new player_id = find_player("k", userid);
 
 	// The original player may have disconnected or the slot may have been reused.
