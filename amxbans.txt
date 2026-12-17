@@ -1,0 +1,1806 @@
+[en]
+; AMXBans language file. Keys are grouped by section; keep the same keys in every language.
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Player-Flagging
+ADMMENU_DISCONNECTED = AMXBans: Disconnected Players
+BANTIME_MENU = Bantime Menu
+REASON_MENU = Banreason Menu
+BAN_MENU = Ban menu
+FLAGGING_MENU = Flag player
+BANDISCONNECTED_MENU = The last %d Players
+UNFLAG_PLAYER = Remove flag
+UNFLAG_MENU = Player already flagged! Options:
+FLAG_PLAYER_NEW = Set new flag
+FLAGREASON_MENU = Flagging-Reason Menu
+FLAGTIME_MENU = Flagtime menu
+BT_BAN_KICK = Ban instantly
+BT_BAN_NEXTMAP = Ban after this map
+BT_BAN_NEXTROUND = Ban after this round
+UPDATE_MENU = Update Menu (%d) Page %d
+NO_MENU_OPENED = No Menu Opened
+
+; ---- Ban reasons ----
+NO_REASONS = No Reasons found
+REASON_1 = Cheater
+REASON_2 = Laming
+REASON_3 = Swearing
+REASON_4 = Wallhack
+REASON_5 = Aimbot
+REASON_6 = Wallhack + Aimbot
+REASON_7 = Camper
+USER_REASON = Userdefined reason
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = Player is already banned.
+PERMANENT = permanent
+BAN_FOR_MINUTES = Ban for %s
+BAN_PERMANENT = Permanent ban
+MSG_1 = You have been banned from this Server!
+MSG_2 = Reason: '%s'
+MSG_3 = Duration: '%s'
+MSG_4 = Your SteamID: '%s'
+MSG_5 = Your IP: '%s'
+MSG_6 = Banned by Admin: %s
+MSG_7 = You can complain about your ban @ %s
+MSG_8 = You have been banned from this Server by Admin %s.
+MSG_9 = You are banned from this Server!
+MSG_10 = You are permanently banned.
+MSG_11 = You have been banned at least one time before.
+MSG_12 = There are %s left of your ban.
+MSG_13 = Banned Nickname: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">You have been banned.</font><br><br><font color=^"black^">Reason: %s<br>Duration: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">You have been banned.</font><br><br><font color=^"black^">Reason: %s<br>Duration: %s<br>SteamID: %s<br>Admin: %s</font>
+KICK_MESSAGE = You are BANNED. Check your console.
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' got banned for '%s'.^n Reason: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' got banned permanent.^n Reason: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' got banned for '%s'.^n Reason: '%s'^n Admin: %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' got banned permanent.^n Reason: '%s'^n Admin: %s
+FLAGG_MESS_ERROR = Flagging of player %s failed
+FLAGG_MESS = You have flagged player %s
+UN_FLAGG_MESS = You removed the flag of player %s
+UN_FLAGG_MESS_ERROR = Flag removing from player %s failed
+FLAGGED = Under observation
+FLAG_FOR_MINUTES = Flag for %s
+FLAG_PERMANENT = Flag permanent
+FLAGGED_PLAYER = Flagged Player(s): %s <%s> Reason: %s
+BLOCKING_DOUBLEBAN = Blocking doubleban from <%s>
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <Time in Minutes> <SteamID | Nickname> <Reason>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = SteamID '%s' banned successfully (IP logged). Player gets kicked.
+STEAMID_IP_BANNED_SUCCESS = Banned Players Ip successfully. Player gets kicked.
+BAN_LOG = %s<%d><%s><%s> has banned %s<%s> for %s (%i Minutes). Reason: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> banned %s<%s> Duration: PERMANENT. Reason: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = No Players found in List!
+BAN_DISCONNECTED_PLAYER_FAILED = Banning failed!
+BAN_DISCONNECTED_PLAYER_SUCCESS = Player has been banned!
+PLAYER_NOT_FOUND = Player %s was not found
+PLAYER_NOT_BANNED = SteamID / IP %s is not banned.
+TOO_MANY_BANS = SteamID / IP %s has %d active bans, cannot unban.
+LOG_UNBAN = %s<%d><%s><%s> unbanned %s
+UNBAN_CONSOLE = %s has been unbanned
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans] Connection failed!
+TQUERY_FAILED = [AMXBans] Query failed!
+TQUERY_ERROR = [AMXBans] Threaded Query Error, Place: %d
+TQUERY_MSG = [AMXBans] Message: %s (%d)
+TQUERY_STATEMENT = [AMXBans] Query statement: %s
+SQL_BANMOD_ONLINE = AMXBans %s is online
+SQL_LOADED_STATIC_REASONS = No Reasons found in Database. Static reasons were loaded instead.
+SQL_LOADED_REASON = 1 Reason loaded from Database.
+SQL_LOADED_REASONS = %d Reasons loaded from Database.
+
+[de]
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Spieler Markieren
+ADMMENU_DISCONNECTED = AMXBans: verlassene Spieler
+BANTIME_MENU = Bannzeit Menu
+REASON_MENU = Banngrund Menu
+BAN_MENU = Ban Menue
+FLAGGING_MENU = Beobachtungs Menu
+BANDISCONNECTED_MENU = Die %d letzten Spieler
+UNFLAG_PLAYER = Entferne Markierung
+UNFLAG_MENU = Spieler bereits markiert! Optionen:
+FLAG_PLAYER_NEW = Neue Markierung setzen
+FLAGREASON_MENU = Beobachtungsgrund Menu
+FLAGTIME_MENU = Beobachtungszeit Menu
+BT_BAN_KICK = Sofortiger Ban
+BT_BAN_NEXTMAP = Bannen nach dieser Map
+BT_BAN_NEXTROUND = Bannen nach dieser Runde
+UPDATE_MENU = Update Menu (%d) Seite %d
+NO_MENU_OPENED = Kein Menu geoeffnet
+
+; ---- Ban reasons ----
+NO_REASONS = Keine Gruende gefunden
+REASON_1 = Cheater
+REASON_2 = Laming
+REASON_3 = Beleidigungen
+REASON_4 = Wallhack
+REASON_5 = Aimbot
+REASON_6 = Wallhack + Aimbot
+REASON_7 = Camper
+USER_REASON = Benutzerdefinierter Grund
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = Spieler wurde bereits gebannt.
+PERMANENT = permanent
+BAN_FOR_MINUTES = Ban fuer %s
+BAN_PERMANENT = Permanenter Ban
+MSG_1 = Du wurdest von diesem Server gebannt!
+MSG_2 = Grund: '%s'
+MSG_3 = Dauer: '%s'
+MSG_4 = Deine SteamID: '%s'
+MSG_5 = Deine IP: '%s'
+MSG_6 = Gebannt durch Admin: %s
+MSG_7 = Du kannst dich ueber deinen Bann hier beschweren @ %s
+MSG_8 = Du wurdest vom Admin %s von diesem Server gebannt.
+MSG_9 = Du bist von diesem Server gebannt!
+MSG_10 = Du bist permanent gebannt.
+MSG_11 = Du wurdest schon mindestens 1x gebannt.
+MSG_12 = Es sind noch %s uebrig von Deinem Bann.
+MSG_13 = Gebannter Nickname: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Du wurdest gebannt.</font><br><br><font color=^"black^">Grund: %s<br>Laenge: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Du wurdest gebannt.</font><br><br><font color=^"black^">Grund: %s<br>Laenge: %s<br>SteamID: %s<br>Admin: %s</font>
+KICK_MESSAGE = Du bist GEBANNT. Ueberpruefe Deine Konsole.
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' wurde fuer '%s' gebannt.^n Grund: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' wurde PERMANENT gebannt.^n Grund: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' wurde fuer '%s' gebannt.^n Grund: '%s'^n Admin %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' wurde PERMANENT gebannt.^n Grund: '%s'^n Admin: %s
+FLAGG_MESS_ERROR = Markieren des Spielers %s fehlgeschlagen
+FLAGG_MESS = Du hast den Spieler %s markiert
+UN_FLAGG_MESS = Du hast die Markierung von Spieler %s entfernt
+UN_FLAGG_MESS_ERROR = Entfernen der Markierung des Spielers %s fehlgeschlagen
+FLAGGED = Unter Beobachtung
+FLAG_FOR_MINUTES = Markieren fuer %s
+FLAG_PERMANENT = Permanentes markieren
+FLAGGED_PLAYER = Markierte(r) Spieler: %s <%s> Grund: %s
+BLOCKING_DOUBLEBAN = Verhinderte Doppel-Ban von <%s>
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <Zeit in Minuten> <SteamID | Nickname> <Grund>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = SteamID '%s' erfolgreich gebannt (IP gespeichert). Spieler wird gekickt.
+STEAMID_IP_BANNED_SUCCESS = Spieler IP erfolgreich gebannt. Spieler wird gekickt
+BAN_LOG = %s<%d><%s><%s> hat %s<%s> fuer %s (%i Minuten) gebannt. Grund: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> gebannt %s<%s> Laenge: PERMANENT. Grund: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = Keine Spieler in der Liste gefunden!
+BAN_DISCONNECTED_PLAYER_FAILED = Bannen des Spielers fehlgeschlagen!
+BAN_DISCONNECTED_PLAYER_SUCCESS = Spieler wurde gebannt
+PLAYER_NOT_FOUND = Spieler %s nicht gefunden
+PLAYER_NOT_BANNED = SteamID / IP %s ist nicht gebannt.
+TOO_MANY_BANS = SteamID / IP %s hat %d aktive Banns, kann nicht entbannt werden.
+LOG_UNBAN = %s<%d><%s><%s> entbannte %s.
+UNBAN_CONSOLE = %s wurde entbannt.
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans] Verbindung fehlgeschlagen!
+TQUERY_FAILED = [AMXBans] Query fehlgeschlagen!
+TQUERY_ERROR = [AMXBans] Threaded Query Error, Ort: %d
+TQUERY_MSG = [AMXBans] Nachricht: %s (%d)
+TQUERY_STATEMENT = [AMXBans] Query statement: %s
+SQL_BANMOD_ONLINE = AMXBans %s ist online
+SQL_LOADED_STATIC_REASONS = Keine Gruende in der Datenbank gefunden. Statische Gruende wurden statt dessen geladen
+SQL_LOADED_REASON = 1 Grund aus der Datenbank geladen
+SQL_LOADED_REASONS = %d Gruende aus der Datenbank geladen
+
+[nl]
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Speler Markering
+ADMMENU_DISCONNECTED = AMXBans: Verlaten Spelers
+BANTIME_MENU = Verban Tijd Menu
+REASON_MENU = Verban Reden Menu
+BAN_MENU = Verban Menu
+FLAGGING_MENU = Markeer Speler
+BANDISCONNECTED_MENU = De Laatste %d Spelers
+UNFLAG_PLAYER = Verwijder Markering
+UNFLAG_MENU = Speler Reeds Gemarkeerd! Opties:
+FLAG_PLAYER_NEW = Nieuwe Markering
+FLAGREASON_MENU = Markeer-Reden Menu
+FLAGTIME_MENU = Markeer Tijd Menu
+BT_BAN_KICK = Verban Onmiddellijk
+BT_BAN_NEXTMAP = Verban na deze Map
+BT_BAN_NEXTROUND = Verban na deze Ronde
+UPDATE_MENU = Update Menu (%d) Pagina %d
+NO_MENU_OPENED = Geen menu geopend
+
+; ---- Ban reasons ----
+NO_REASONS = Geen Redenen Gevonden
+REASON_1 = Valsspeler
+REASON_2 = Loom Zijn
+REASON_3 = Vloeken
+REASON_4 = Wallhack
+REASON_5 = Aimbot
+REASON_6 = Wallhack + Aimbot
+REASON_7 = Camper
+USER_REASON = Gebruiker gedefinieerde Reden
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = Speler is reeds verbannen.
+PERMANENT = permanent 
+BAN_FOR_MINUTES = Verban voor %s
+BAN_PERMANENT = Permanente Verbanning
+MSG_1 = Je bent verbannen van deze Server!
+MSG_2 = Reden: '%s'
+MSG_3 = Duur: '%s'
+MSG_4 = Jouw SteamID: '%s'
+MSG_5 = Jouw IP: '%s'
+MSG_6 = Verbannen door Beheerder: %s
+MSG_7 = Je kan klagen over je verbanning op %s
+MSG_8 = Je bent verbannen van deze server door Beheerder %s.
+MSG_9 = Je bent verbannen van deze server!
+MSG_10 = Je bent permanent verbannen.
+MSG_11 = Je bent ten minste al 1 keer verbannen.
+MSG_12 = Er zijn %s over van jouw verbanning.
+MSG_13 = Verbannen Gebruikersnaam: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Je bent verbannen.</font><br><br><font color=^"black^">Reden: %s<br>Duur: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Je bent verbannen.</font><br><br><font color=^"black^">Reden: %s<br>Duur: %s<br>SteamID: %s<br>Beheerder: %s</font>
+KICK_MESSAGE = Je bent VERBANNEN. Kijk in je console.
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' is verbannen voor '%s'.^n Reden: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' is permanent verbannen.^n Reden: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' is verbannen voor '%s'.^n Reden: '%s'^n Beheerder: %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' is permanent verbannen.^n Reden: '%s'^n Beheerder: %s
+FLAGG_MESS_ERROR = Markeren van Speler %s gefaald
+FLAGG_MESS = Je hebt speler %s gemarkeerd
+UN_FLAGG_MESS = Je verwijderde de markering van speler %s
+UN_FLAGG_MESS_ERROR = Verwijderen van markering van speler %s gefaald
+FLAGGED = Onder observatie
+FLAG_FOR_MINUTES = Markeer voor %s
+FLAG_PERMANENT = Markeer Permanent
+FLAGGED_PLAYER = Speler(s) aangeduid: %s <%s> Reden: %s
+BLOCKING_DOUBLEBAN = Dubbele verbanning geblokkeerd voor <%s>
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <Tijd in Minuten> <SteamID | Gebruikersnaam> <Reden>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = SteamID '%s' is succesvol verbannen (IP gelogd). Speler wordt verwijderd.
+STEAMID_IP_BANNED_SUCCESS = IP van Speler succesvol verbannen. Speler wordt verwijderd.
+BAN_LOG = %s<%d><%s><%s> heeft %s<%s> verbannen voor %s (%i Minuten). Reden: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> heeft %s<%s> verbannen. Duur: PERMANENT. Reden: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = Geen Spelers gevonden op de Lijst!
+BAN_DISCONNECTED_PLAYER_FAILED = Verbannen Gefaald!
+BAN_DISCONNECTED_PLAYER_SUCCESS = Speler is Verbannen!
+PLAYER_NOT_FOUND = Speler %s kon niet gevonden worden
+PLAYER_NOT_BANNED = SteamID / IP %s is niet verbannen.
+TOO_MANY_BANS = SteamID / IP %s heeft %d actieve verbanningen, kan niet ontbannen.
+LOG_UNBAN = %s<%d><%s><%s> ontbande %s
+UNBAN_CONSOLE = %s is ontbannen
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans] Connectie Gefaald!
+TQUERY_FAILED = [AMXBans] Query gefaald!
+TQUERY_ERROR = [AMXBans] Vertakte Query Fout, Plaats: %d
+TQUERY_MSG = [AMXBans] Bericht: %s (%d)
+TQUERY_STATEMENT = [AMXBans] Query verklaring: %s
+SQL_BANMOD_ONLINE = AMXBans %s is online
+SQL_LOADED_STATIC_REASONS = Geen Redenen gevonden in de database. Statische Redenen zijn geladen.
+SQL_LOADED_REASON = 1 Reden geladen van de Database.
+SQL_LOADED_REASONS = %d Redenen geladen van de Database.
+SQL_CANT_LOAD_RedenS = SQL fout: Kan Verban Redenen niet laden: '%s'
+
+[sv]
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Flagga Spelare
+ADMMENU_DISCONNECTED = AMXBans: Frankopplade Spelare
+BANTIME_MENU = L'a'ngd
+REASON_MENU = Anledningar
+BAN_MENU = Bannlys
+FLAGGING_MENU = Flagga spelare
+BANDISCONNECTED_MENU = De sista %d spelarna
+UNFLAG_PLAYER = Ta bort flaggning
+UNFLAG_MENU = Spelaren 'a'r redan flaggad! Inst'a'llningar:
+FLAG_PLAYER_NEW = S'a'tt ny flagga
+FLAGREASON_MENU = Flagg Anledningar
+FLAGTIME_MENU = Flaggnings L'a'ngd
+BT_BAN_KICK = Bannlys direkt
+BT_BAN_NEXTMAP = Banlys efter banans slut
+BT_BAN_NEXTROUND = Bannlys efter denna runda
+UPDATE_MENU = Update Menu (%d) Page %d
+NO_MENU_OPENED = No Menu Opened
+
+; ---- Ban reasons ----
+NO_REASONS = Inga anledningar funna
+REASON_1 = Cheater
+REASON_2 = Laming
+REASON_3 = Swearing
+REASON_4 = Wallhack
+REASON_5 = Aimbot
+REASON_6 = Wallhack + Aimbot
+REASON_7 = Camper
+USER_REASON = Egen anledning
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = Spelare 'a'r redan bannlyst.
+PERMANENT = permanent
+BAN_FOR_MINUTES = Bannlys i %s
+BAN_PERMANENT = Permanent bann
+MSG_1 = Du har blivit bannlyst fran denna server!
+MSG_2 = Anledning: '%s'
+MSG_3 = L'a'ngd: '%s'
+MSG_4 = Ditt SteamID: '%s'
+MSG_5 = Ditt IP: '%s'
+MSG_6 = Bannlyst av Admin: %s
+MSG_7 = Du kan 'o'verklaga din ban @ %s
+MSG_8 = Du har blivit bannlyst fran denna server av admin %s.
+MSG_9 = Du 'a'r bannlyst fran denna server!
+MSG_10 = Du 'a'r permanent bannlyst fran denna server.
+MSG_11 = Du har blivit bannlyst minst en gang f'o'rut.
+MSG_12 = Det 'a'r %s minuter kvar av din bann.
+MSG_13 = Bannlyst med nicket: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Du 'a'r bannlyst.</font><br><br><font color=^"black^">Anledning: %s<br>L'a'ngd: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Du har blivit bannlyst.</font><br><br><font color=^"black^">Anledning: %s<br>Duration: %s<br>SteamID: %s<br>Admin: %s</font>
+KICK_MESSAGE = Du 'a'r BANNLYST. Kontrollera din console.
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' blev bannlyst i '%s'.^n Anledning: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' blev bannlyst permanent.^n Anledning: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' blev bannlyst i '%s'.^n Anledning: '%s'^n Admin: %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' blev bannlyst permanent.^n Anledning: '%s'^n Admin: %s
+FLAGG_MESS_ERROR = Flaggning av spelare %s misslyckades
+FLAGG_MESS = Du har flaggat spelare %s
+UN_FLAGG_MESS = Du har tagit bort flaggning av spelare %s
+UN_FLAGG_MESS_ERROR = Borttagning av flagga fran spelare %s misslyckades
+FLAGGED = Under observation
+FLAG_FOR_MINUTES = Flagga i %s
+FLAG_PERMANENT = Flagga permanent
+FLAGGED_PLAYER = Flagged Player(s): %s <%s> Reason: %s 
+BLOCKING_DOUBLEBAN = Blocking doubleban from <%s>
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <tid i minuter> <SteamID | alias> <anledning>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = SteamID '%s' bannlystes (IP loggat). Spelaren kickas.
+STEAMID_IP_BANNED_SUCCESS = Bannlyste spelarens IP. Spelaren kickas.
+BAN_LOG = %s<%d><%s><%s> har bannlyst %s<%s> i %s (%i minuter). Anledning: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> bannlystes %s<%s> L'a'ngd: PERMANENT. Anledning: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = Inga spelare funna i listan!
+BAN_DISCONNECTED_PLAYER_FAILED = Bannlysning misslyckades!
+BAN_DISCONNECTED_PLAYER_SUCCESS = Spelaren har blivit bannlyst!
+PLAYER_NOT_FOUND = Player %s was not found
+PLAYER_NOT_BANNED = SteamID / IP %s 'a'r inte bannlyst.
+TOO_MANY_BANS = SteamID / IP %s har %d bannlysningar, kan inte ta bort bannlysning.
+LOG_UNBAN = %s<%d><%s><%s> tog bort bannlysning %s
+UNBAN_CONSOLE = bannlysning borttagen f'o'r %s
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans][SQL] Anslutning misslyckades!
+TQUERY_FAILED = [AMXBans][SQL] Query misslyckades!
+TQUERY_ERROR = [AMXBans][SQL] Threaded Query Error, Placering: %d
+TQUERY_MSG = [AMXBans][SQL] Meddelande: %s (%d)
+TQUERY_STATEMENT = [AMXBans][SQL] Query statement: %s
+SQL_BANMOD_ONLINE = AMXBans %s 'a'r online
+SQL_LOADED_STATIC_REASONS = Inga anledningar funna in databasen. Statiska anledningar laddades ist'a'llet.
+SQL_LOADED_REASON = 1 Anledning laddad fran databasen.
+SQL_LOADED_REASONS = %d Anledningar laddade fran databasen.
+
+[ro]
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Marcare Jucatori
+ADMMENU_DISCONNECTED = AMXBans: Jucatori deconectati
+BANTIME_MENU = Meniul pentru durata banului
+REASON_MENU = Meniul pentru motivul banului
+BAN_MENU = Meniul de Ban
+FLAGGING_MENU = Marcheaza jucatorul
+BANDISCONNECTED_MENU = Ultimii %d Jucatori
+UNFLAG_PLAYER = Elimina Marcare
+UNFLAG_MENU = Jucatorul este deja marcat! Optiuni:
+FLAG_PLAYER_NEW = Seteaza un nou marcaj
+FLAGREASON_MENU = Meniul pentru motivele marcarii
+FLAGTIME_MENU = Meniul pentru durata marcarii
+BT_BAN_KICK = Ban instant
+BT_BAN_NEXTMAP = Baneaza dupa aceasta harta
+BT_BAN_NEXTROUND = Baneaza dupa aceasta runda
+UPDATE_MENU = Actualizeaza meniu (%d) Pagina %d
+NO_MENU_OPENED = Nici un meniu deschis
+
+; ---- Ban reasons ----
+NO_REASONS = Nu au fost gasite motive
+REASON_1 = Cheater
+REASON_2 = Laming
+REASON_3 = Injuraturi
+REASON_4 = Wallhack
+REASON_5 = Aimbot
+REASON_6 = Wallhack + Aimbot
+REASON_7 = Camper
+USER_REASON = Motivul este definit de utilizator
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = Jucatorul este deja banat.
+PERMANENT = permanent
+BAN_FOR_MINUTES = Ban pentru %s
+BAN_PERMANENT = Ban permanent
+MSG_1 = Ai fost banat pe acest server!
+MSG_2 = Motivul: '%s'
+MSG_3 = Durata: '%s'
+MSG_4 = SteamID-ul tau: '%s'
+MSG_5 = IP-ul tau: '%s'
+MSG_6 = Banat de Adminul: %s
+MSG_7 = Poti formula o plangere @ %s
+MSG_8 = Ai fost banat pe acest Server de Adminul %s.
+MSG_9 = Esti banat pe acest server!
+MSG_10 = Esti banat permanent.
+MSG_11 = Ai fost banat cel putin odata in trecut.
+MSG_12 = Mai sunt %s ramase din banul tau.
+MSG_13 = Nick-ul pe care ai primit ban: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Ai fost banat.</font><br><br><font color=^"black^">Motiv: %s<br>Durata: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Ai fost banat.</font><br><br><font color=^"black^">Motiv: %s<br>Durata: %s<br>SteamID: %s<br>Admin: %s</font>
+KICK_MESSAGE = Esti banat. Verificati consola.
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' a fost banat pentru '%s'.^n Movitul: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' a fost banat permanent.^n Motivul: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' a fost banat pentru '%s'.^n Motivul: '%s'^n Admin: %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' a fost banat permanent.^n Motivul: '%s'^n Admin: %s
+FLAGG_MESS_ERROR = Marcarea jucatorului %s a esuat
+FLAGG_MESS = Ai marcat jucatorul %s
+UN_FLAGG_MESS = Ai sters marcarea jucatorului %s
+UN_FLAGG_MESS_ERROR = Stergerea marcajului de la jucatorul %s a esuat
+FLAGGED = Sub Observatie
+FLAG_FOR_MINUTES = Marcare pentru %s
+FLAG_PERMANENT = Marcare permanenta
+FLAGGED_PLAYER = Jucator(i) marcati: %s <%s> Motiv: %s
+BLOCKING_DOUBLEBAN = Blocare dublu-ban de la <%s>
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <Timpul in Minute> <SteamID | Nume> <Motiv>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = SteamID-ul '%s' a fost banat cu succes (IP-ul a fost logat). Jucatorul primeste kick.
+STEAMID_IP_BANNED_SUCCESS = IP-ul jucatorului a fost banat cu succes. Jucatorul primeste kick.
+BAN_LOG = %s<%d><%s><%s> a banat %s<%s> pentru %s (%i Minute). Motivul: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> a banat %s<%s> Durata: PERMANENT. Motivul: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = Niciun jucator nu a fost gasit in lista!
+BAN_DISCONNECTED_PLAYER_FAILED = Banarea a esuat!
+BAN_DISCONNECTED_PLAYER_SUCCESS = Jucatorul a fost banat!
+PLAYER_NOT_FOUND = Jucatorul %s nu a fost gasit
+PLAYER_NOT_BANNED = SteamID / IP %s nu este interzis.
+TOO_MANY_BANS = SteamID / IP %s are %d interdicţii active, nu pot fii deblocaţi.
+LOG_UNBAN = %s<%d><%s><%s> deblocat %s
+UNBAN_CONSOLE = %s a fost deblocat
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans] Conexiune esuata!
+TQUERY_FAILED = [AMXBans] Interogare esuata!
+TQUERY_ERROR = [AMXBans] Eroare in cadrul interogarii, locul: %d
+TQUERY_MSG = [AMXBans] Mesaj: %s (%d)
+TQUERY_STATEMENT = [AMXBans] Declaratia interogarii: %s
+SQL_BANMOD_ONLINE = AMXBans %s este online
+SQL_LOADED_STATIC_REASONS = Nu au fost gasite motive in baza de date. In schimb au fost incarcate cele standard.
+SQL_LOADED_REASON = Un motiv a fost incarcat din baza de date.
+SQL_LOADED_REASONS = Un numar de %d motive au fost incarcate din baza de date.
+
+[pl]
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Oznacz Gracza
+ADMMENU_DISCONNECTED = AMXBans: Rozlaczono Graczy
+BANTIME_MENU = Menu czasow bana
+REASON_MENU = Menu powodow bana
+BAN_MENU = Menu Bana
+FLAGGING_MENU = Oznaczenia gracza
+BANDISCONNECTED_MENU = Ostatni %d graczy
+UNFLAG_PLAYER = Usun Oznaczenie
+UNFLAG_MENU = Gracz juz zostal oznaczony! Opcje:
+FLAG_PLAYER_NEW = Ustaw nowe oznaczenie
+FLAGREASON_MENU = Menu powodow oznaczenia
+FLAGTIME_MENU = Menu czasow oznaczenia
+BT_BAN_KICK = Ban natychmiastowy
+BT_BAN_NEXTMAP = Ban po tej mapie
+BT_BAN_NEXTROUND = Ban po tej rundzie
+UPDATE_MENU = Aktualizacja Menu (%d) Strona %d
+NO_MENU_OPENED = Nie Otwarto Menu
+
+; ---- Ban reasons ----
+NO_REASONS = Nie znaleziono powodow bana
+REASON_1 = Czitowanie
+REASON_2 = Lamienie
+REASON_3 = Przeklinanie
+REASON_4 = Wallhack
+REASON_5 = Aimbot
+REASON_6 = Wallhack + Aimbot
+REASON_7 = Kampienie
+USER_REASON = Powod podany przez Gracza
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = Gracz jest juz zbanowany.
+PERMANENT = Na Zawsze
+BAN_FOR_MINUTES = Ban na %s
+BAN_PERMANENT = Ban Permanentny
+MSG_1 = Zostales zbanowany na tym serwerze!
+MSG_2 = Powod: '%s'
+MSG_3 = Dlugosc bana: '%s'
+MSG_4 = Twoj SteamID: '%s'
+MSG_5 = Twoje IP: '%s'
+MSG_6 = Zbanowany przez Admina: %s
+MSG_7 = Mozesz wyjasnic sprawe swojego bana na @ %s
+MSG_8 = Zostales zbanowany na tym serwerze przez Admina %s.
+MSG_9 = Jestes zbanowany na tym serwerze!
+MSG_10 = Jestes zbanowany Permanentnie.
+MSG_11 = Zostales juz wczesniej zbanowany przynajmniej raz.
+MSG_12 = Pozostalo ci %s bana.
+MSG_13 = Zbanowany Nick: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Zostales zbanowany.</font><br><br><font color=^"black^">Powod: %s<br>Dlugosc bana: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Zostales zbanowany.</font><br><br><font color=^"black^">Powod: %s<br>Dlugosc bana: %s<br>SteamID: %s<br>Admin: %s</font>
+KICK_MESSAGE = Zostales ZBANOWANY. Sprawdz swoja Konsole.
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' dostal bana na '%s'.^n Powod: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' dostal bana na zawsze.^n Powod: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' dostal bana na '%s'.^n Powod: '%s'^n Admin: %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' dostal na zawsze bana.^n Powod: '%s'^n Admin: %s
+FLAGG_MESS_ERROR = Oznaczenie gracza %s nie powiodlo sie
+FLAGG_MESS = Oznaczyles gracza %s
+UN_FLAGG_MESS = Odznaczyles gracza %s
+UN_FLAGG_MESS_ERROR = Odznaczenie gracza %s nie powiodlo sie
+FLAGGED = Pod oberwacja
+FLAG_FOR_MINUTES = Oznaczenie na %s
+FLAG_PERMANENT = Oznacz na zawsze
+FLAGGED_PLAYER = Oznaczono Gracza(y): %s <%s> Powod: %s
+BLOCKING_DOUBLEBAN = Blokada drugiego bana dla <%s>
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <Czas w Minutach> <SteamID | Nick gracza> <Powod Bana>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = Pomyslnie zbanowano SteamID '%s' (IP w logach). Gracz dostanie Kicka.
+STEAMID_IP_BANNED_SUCCESS = Pomyslnie Zbanowano IP Gracza. Gracz dostanie Kicka.
+BAN_LOG = %s<%d><%s><%s> zostal zbanowany %s<%s> na %s (%i Minut/y). Powod: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> zbanowany %s<%s> Dlugosc bana: NA ZAWSZE. Powod: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = Nie znaleziono Graczy na liscie!
+BAN_DISCONNECTED_PLAYER_FAILED = Banowanie nie powiodlo sie!
+BAN_DISCONNECTED_PLAYER_SUCCESS = Gracz zostal zbanowany!
+PLAYER_NOT_FOUND = Gracz %s nie zostal znaleziony
+PLAYER_NOT_BANNED = SteamID / IP %s nie jest zbanowane.
+TOO_MANY_BANS = SteamID / IP %s ma %d aktywnych banow. Nie mozna odbanowac.
+LOG_UNBAN = %s<%d><%s><%s> odbanowal %s
+UNBAN_CONSOLE = %s zostal odbanowany
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans] Polaczenie nie powiodlo sie!
+TQUERY_FAILED = [AMXBans] Zapytanie nie powiodlo sie!
+TQUERY_ERROR = [AMXBans] Blad zapytania , Miejsce: %d
+TQUERY_MSG = [AMXBans] Wiadomosc: %s (%d)
+TQUERY_STATEMENT = [AMXBans] Raport zapytania: %s
+SQL_BANMOD_ONLINE = AMXBans %s jest wlaczony
+SQL_LOADED_STATIC_REASONS = Nie znaleziono powodow banow w bazie danych. Zaladowano standardowe.
+SQL_LOADED_REASON = Zaladowano 1 powod bana z Bazy danych.
+SQL_LOADED_REASONS = Zaladowano %d powody/ow bana z Bazy danych.
+
+[ru]
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Помеченные игроки
+ADMMENU_DISCONNECTED = AMXBans: Отключенные игроки
+BANTIME_MENU = Выбор времени бана
+REASON_MENU = Выбор причины бана
+BAN_MENU = Меню бана
+FLAGGING_MENU = Пометить игрока
+BANDISCONNECTED_MENU = Последние %d игроков(а)
+UNFLAG_PLAYER = Удалить флаг
+UNFLAG_MENU = Игрок уже помечен! Настройки:
+FLAG_PLAYER_NEW = Установить новый флаг
+FLAGREASON_MENU = Причины
+FLAGTIME_MENU = Время флагов
+BT_BAN_KICK = ВНЕЗАПНЫЙ бан
+BT_BAN_NEXTMAP = Бан после этой карты
+BT_BAN_NEXTROUND = Бан после этого раунда
+UPDATE_MENU = Обновить меню (%d) Страница %d
+NO_MENU_OPENED = Меню не открыто
+
+; ---- Ban reasons ----
+NO_REASONS = Причины бана не найдены.
+REASON_1 = Читер
+REASON_2 = Ламер
+REASON_3 = Мат / оскорбления
+REASON_4 = Валлхак
+REASON_5 = Аим
+REASON_6 = Валлхак + Аим
+REASON_7 = Кемпер
+USER_REASON = Иная причина
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = Игрок уже забанен.
+PERMANENT = навсегда
+BAN_FOR_MINUTES = Бан на %s
+BAN_PERMANENT = Бан навсегда
+MSG_1 = Вы были забанены на этом сервере!
+MSG_2 = Причина: '%s'
+MSG_3 = Продолжительность: '%s'
+MSG_4 = Ваш SteamID: '%s'
+MSG_5 = Ваш IP: '%s'
+MSG_6 = Администратор: %s
+MSG_7 = Вы можете подать апелляцию @ %s
+MSG_8 = Вы были забанены на этом сервере админом %s.
+MSG_9 = Вы забанены на этом сервере!
+MSG_10 = Вы забанены навсегда.
+MSG_11 = Вы были забанены более 1 раза.
+MSG_12 = Осталось %s до окончания бана.
+MSG_13 = Ник: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Вы были забанены.</font><br><br><font color=^"black^">Причина: %s<br>Продолжительность: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Вы были забанены.</font><br><br><font color=^"black^">Причины: %s<br>Продолжительность: %s<br>SteamID: %s<br>Администратор: %s</font>
+KICK_MESSAGE = Вы были ВЫПИЛЕНЫ С СЕРВЕРА. Проверьте консоль.
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' был забанен на '%s'.^n Причина: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' был забанен НАВСЕГДА.^n Причина: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' был забанен на '%s'.^n Причина: '%s'^n Админом: %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' был забанен навсегда.^n Причина: '%s'^n Админом: %s
+FLAGG_MESS_ERROR = Не удалось пометить игрока %s
+FLAGG_MESS = Вы пометили игрока %s
+UN_FLAGG_MESS = Вы удалили пометку у игрока %s
+UN_FLAGG_MESS_ERROR = Удаление пометки у игрока %s не удалось
+FLAGGED = Под наблюдением
+FLAG_FOR_MINUTES = Пометить на %s
+FLAG_PERMANENT = Пометить навсегда
+FLAGGED_PLAYER = Помеченный игрок: %s <%s> Причина: %s
+BLOCKING_DOUBLEBAN = Заблокирован двойной бан от <%s>
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <время в минутах> <SteamID | ник> <причина>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = SteamID '%s' успешно забанен (IP записан). Игрок будет удален с сервера.
+STEAMID_IP_BANNED_SUCCESS = Игрок успешно забанен по IP. Игрок будет удален с сервера.
+BAN_LOG = %s<%d><%s><%s> забанил %s<%s> на %s (%i минут). Причина: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> забанил %s<%s> Продолжительность: НАВСЕГДА. Причина: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = Игроки отсутствующий!
+BAN_DISCONNECTED_PLAYER_FAILED = Ошибка при прописывании бана!
+BAN_DISCONNECTED_PLAYER_SUCCESS = Игрок забанен!
+PLAYER_NOT_FOUND = Игрок %s не найден
+PLAYER_NOT_BANNED = SteamID / IP игрока %s не найден.
+TOO_MANY_BANS = На SteamID / IP игрока %s %d активный(х) бан(ов).
+LOG_UNBAN = %s<%d><%s><%s> разбанил %s
+UNBAN_CONSOLE = %s разбанен
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans] Ошибка при соединении!
+TQUERY_FAILED = [AMXBans] Ошибка при запросе!
+TQUERY_ERROR = [AMXBans] Ошибка в запросе, строка: %d
+TQUERY_MSG = [AMXBans] Сообщение: %s (%d)
+TQUERY_STATEMENT = [AMXBans] Выполнение запроса: %s
+SQL_BANMOD_ONLINE = AMXBans %s работает!
+SQL_LOADED_STATIC_REASONS = Не найдены причины банов в БД. Загружены стандартные.
+SQL_LOADED_REASON = 1 причина бана загружена из БД.
+SQL_LOADED_REASONS = %d причин(а) банов(а) загружены(а) из БД.
+
+[no]
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Flagge Spillere
+ADMMENU_DISCONNECTED = AMXBans: Frakoblede Spillere
+BANTIME_MENU = Bantid Meny
+REASON_MENU = Bangrunn Meny
+BAN_MENU = Ban meny
+FLAGGING_MENU = Flagge spillere
+BANDISCONNECTED_MENU = Siste %d Spillere
+UNFLAG_PLAYER = Fjern flagging
+UNFLAG_MENU = Spiller er allerede flagget! Muligheter:
+FLAG_PLAYER_NEW = Sett nytt flagg
+FLAGREASON_MENU = Flagging-grunn Meny
+FLAGTIME_MENU = Flaggtid meny
+BT_BAN_KICK = Bannlys direkte
+BT_BAN_NEXTMAP = Bannlys etter denne banen
+BT_BAN_NEXTROUND = Bannlys etter denne runden
+UPDATE_MENU = Update Menu (%d) Page %d
+NO_MENU_OPENED = No Menu Opened
+
+; ---- Ban reasons ----
+NO_REASONS = Ingen Grunner Funnet
+REASON_1 = Cheating
+REASON_2 = Laming
+REASON_3 = Swearing
+REASON_4 = Wallhack
+REASON_5 = Aimbot
+REASON_6 = Wallhack + Aimbot
+REASON_7 = Camper
+USER_REASON = Brukerdefinert grunn
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = Spiller er allerede bannlyst.
+PERMANENT = permanent
+BAN_FOR_MINUTES = Bannlyst i %s
+BAN_PERMANENT = Permanent bannlyst
+MSG_1 = Du har blitt bannlyst fra denne Serveren!
+MSG_2 = Grunn: '%s'
+MSG_3 = Lengde: '%s'
+MSG_4 = Din SteamID: '%s'
+MSG_5 = Din IP: '%s'
+MSG_6 = Bannlyst av Admin: %s
+MSG_7 = Du kan klage om din ban @ %s
+MSG_8 = Du har blitt bannlyst fra denne server av Admin %s.
+MSG_9 = Du er bannlyst fra denne Serveren!
+MSG_10 = Du er permanent bannlyst fra denne Serveren!
+MSG_11 = Du har blitt bannlyst minst en gang tidligere.
+MSG_12 = Det er %s igjen av din ban.
+MSG_13 = Bannlyst Alias: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Du har blitt bannlyst.</font><br><br><font color=^"black^">Grunn: %s<br>Lengde: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Du har blitt bannlyst.</font><br><br><font color=^"black^">Grunn: %s<br>Lengde: %s<br>SteamID: %s<br>Admin: %s</font>
+KICK_MESSAGE = Du er BANNED. Sjeck din konsoll.
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' ble bannlyst for '%s'.^n Grunn: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' ble bannlyst permanent.^n Grunn: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' ble bannlyst for '%s'.^n Grunn: '%s'^n Admin: %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' ble bannlyst permanent.^n Grunn: '%s'^n Admin: %s
+FLAGG_MESS_ERROR = Flagging av spiller %s mislyktes
+FLAGG_MESS = Du har flagget spiller %s
+UN_FLAGG_MESS = Du fjernet flagging av spiller %s
+UN_FLAGG_MESS_ERROR = Flagging fjernet fra spiller %s mislyktes
+FLAGGED = Under observasjon
+FLAG_FOR_MINUTES = Flagg for %s
+FLAG_PERMANENT = Flagg permanent
+FLAGGED_PLAYER = Flagged Player(s): %s <%s> Reason: %s
+BLOCKING_DOUBLEBAN = Blocking doubleban from <%s>
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <Tid i minutter> <SteamID | Alias> <Grunn>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = SteamID '%s' bannlyst (IP logget). Spiller blir sparket.
+STEAMID_IP_BANNED_SUCCESS = Bannlyst Spiller Ip. Spiller blir sparket.
+BAN_LOG = %s<%d><%s><%s> har bannlyst %s<%s> for %s (%i Minutter). Grunn: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> bannlyst %s<%s> Lengde: PERMANENT. Grunn: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = Ingen Spillere funnet i listen!
+BAN_DISCONNECTED_PLAYER_FAILED = Bannlysing mislyktes!
+BAN_DISCONNECTED_PLAYER_SUCCESS = Spiller har blitt bannlyst!
+PLAYER_NOT_FOUND = Player %s was not found
+PLAYER_NOT_BANNED = SteamID / IP %s is not banned.
+TOO_MANY_BANS = SteamID / IP %s has %d active bans, cannot unban.
+LOG_UNBAN = %s<%d><%s><%s> unbanned %s
+UNBAN_CONSOLE = %s has been unbanned
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans] Tilkobling mislyktes!
+TQUERY_FAILED = [AMXBans] Query mislyktes!
+TQUERY_ERROR = [AMXBans] Threaded Query Error, Plassering: %d
+TQUERY_MSG = [AMXBans] Meslding: %s (%d)
+TQUERY_STATEMENT = [AMXBans] Query statement: %s
+SQL_BANMOD_ONLINE = AMXBans %s er online
+SQL_LOADED_STATIC_REASONS = Ingen grunner funnet i databasen. Statiske grunner lades istedenfor.
+SQL_LOADED_REASON = 1 Grunn lastet fra Databasen.
+SQL_LOADED_REASONS = %d Grunner lastet fra databasen.
+
+[cz]
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Oznacovani hracu
+ADMMENU_DISCONNECTED = AMXBans: Odpojeni hraci
+BANTIME_MENU = Bantime Menu
+REASON_MENU = Banreason Menu
+BAN_MENU = Ban menu
+FLAGGING_MENU = Oznacit hrace
+BANDISCONNECTED_MENU = Poslednich %d hracu
+UNFLAG_PLAYER = Odstranit znacku
+UNFLAG_MENU = Hrac je jiz oznackovany:
+FLAG_PLAYER_NEW = Nastavit novou znacku
+FLAGREASON_MENU = Duvody znaceni - Menu
+FLAGTIME_MENU = Menu delky oznaceni
+BT_BAN_KICK = Zabanovat okamzite
+BT_BAN_NEXTMAP = Zabanovat na konci mapy
+BT_BAN_NEXTROUND = Zabanovat po tomto kole
+UPDATE_MENU = Update Menu (%d) Page %d
+NO_MENU_OPENED = No Menu Opened
+
+; ---- Ban reasons ----
+NO_REASONS = Zadne duvody nenalezeny
+REASON_1 = Cheater
+REASON_2 = Demence
+REASON_3 = Nadavky/vulgarism
+REASON_4 = Wallhack
+REASON_5 = Aimbot
+REASON_6 = Wallhack + Aimbot
+REASON_7 = Kempeni
+USER_REASON = Vlastni duvod
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = Hrac je jiz zabanovan.
+PERMANENT = trvaly
+BAN_FOR_MINUTES = %s ban
+BAN_PERMANENT = Trvaly ban
+MSG_1 = Byl jsi zabanovan na tomto serveru!
+MSG_2 = Duvod: '%s'
+MSG_3 = Delka: '%s'
+MSG_4 = Tve SteamID: '%s'
+MSG_5 = Tva IP: '%s'
+MSG_6 = Zabanovan adminem: %s
+MSG_7 = Pro unban jdete na @ %s
+MSG_8 = Byl jsi zabanovan na tomto serveru adminem %s.
+MSG_9 = Jsi zabanovan na tomto serveru!
+MSG_10 = Mas trvaly ban.
+MSG_11 = Byl jsi zabanovan alespon jednou pred.
+MSG_12 = Zbyva jeste %s z tveho banu.
+MSG_13 = Zabanovan nick: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Byl jsi zabanovan.</font><br><br><font color=^"black^">Duvod: %s<br>Delka: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Byl jsi zabanovan.</font><br><br><font color=^"black^">Duvod: %s<br>Delka: %s<br>SteamID: %s<br>Admin: %s</font>
+KICK_MESSAGE = Mas BAN. Zkontroluj konzoli!
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' byl zabanovan na '%s'.^n Duvod: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' byl trvale zabanovan.^n Duvod: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' byl zabanovan na '%s'.^n Duvod: '%s'^n Admin: %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' byl trvale zabanovan.^n Duvod: '%s'^n Admin: %s
+FLAGG_MESS_ERROR = Oznacovani hrace %s selhalo
+FLAGG_MESS = Oznacil jsi hrace %s
+UN_FLAGG_MESS = Odstranil jsi znacku hrace %s
+UN_FLAGG_MESS_ERROR = Odstraneni znacky hrace %s selhalo
+FLAGGED = Pod dohledem
+FLAG_FOR_MINUTES = Oznaceni na %s
+FLAG_PERMANENT = Trvale oznaceni
+FLAGGED_PLAYER = Flagged Player(s): %s <%s> Reason: %s
+BLOCKING_DOUBLEBAN = Blocking doubleban from <%s>
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <cas v minutach> <SteamID | prezdivka> <duvod>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = SteamID '%s' bylo zabanovano uspesne. (IP zalogovana). Hrac bude vyhozen.
+STEAMID_IP_BANNED_SUCCESS = IP byla uspesne zabanovana. Hrac bude vyhozen.
+BAN_LOG = %s<%d><%s><%s> zabanoval %s<%s> na %s (%i minut). Duvod: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> zabanoval %s<%s> Delka: TRVALY. Duvod: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = Zadni hraci nenalezeni!
+BAN_DISCONNECTED_PLAYER_FAILED = Banovani selhalo!
+BAN_DISCONNECTED_PLAYER_SUCCESS = Hrac byl zabanovan!
+PLAYER_NOT_FOUND = Player %s was not found
+PLAYER_NOT_BANNED = SteamID / IP %s neni zabanovano.
+TOO_MANY_BANS = SteamID / IP %s ma %d aktivni ban, nemuze unban.
+LOG_UNBAN = %s<%d><%s><%s> odbanovan %s
+UNBAN_CONSOLE = %s byl odbanovan
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans] Pripojeni selhalo!
+TQUERY_FAILED = [AMXBans] SQL dotaz selhal!
+TQUERY_ERROR = [AMXBans] Dotaz selhal, misto: %d
+TQUERY_MSG = [AMXBans] Zprava: %s (%d)
+TQUERY_STATEMENT = [AMXBans] Prehled dotazu: %s
+SQL_BANMOD_ONLINE = AMXBans %s je zapnuto
+SQL_LOADED_STATIC_REASONS = Zadne duvody banu nebyly v databazi nalezeny. Budou nactene zakladni.
+SQL_LOADED_REASON = 1 duvod banu nacten z databaze.
+SQL_LOADED_REASONS = %d duvody/u nacteno z databaze.
+
+[sk]
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Oznacovanie hracov
+ADMMENU_DISCONNECTED = AMXBans: Odpojeni hraci
+BANTIME_MENU = Menu dlzky banov
+REASON_MENU = Menu dovodov banov
+BAN_MENU = Menu banov
+FLAGGING_MENU = Oznacit hraca
+BANDISCONNECTED_MENU = Poslednych %d hracov
+UNFLAG_PLAYER = Odstranit oznacenie
+UNFLAG_MENU = Hrac uz je oznaceny! Moznosti:
+FLAG_PLAYER_NEW = Nastavit nove oznacenie
+FLAGREASON_MENU = Menu dovodov oznacenia
+FLAGTIME_MENU = Menu dlzky oznaceni
+BT_BAN_KICK = Zabanovat okamzite
+BT_BAN_NEXTMAP = Zabanovat po skonceni mapy
+BT_BAN_NEXTROUND = Zabanovat po tomto kole
+UPDATE_MENU = Aktualizovať Menu (%d) stránka %d
+NO_MENU_OPENED = Nie je otvorené menu
+
+; ---- Ban reasons ----
+NO_REASONS = Ziadne dovody nenajdene
+REASON_1 = Cheater
+REASON_2 = Laming/Demencia
+REASON_3 = Nadavanie
+REASON_4 = Wallhack
+REASON_5 = Aimbot
+REASON_6 = Wallhack + Aimbot
+REASON_7 = Camper
+USER_REASON = Vlastny dovod
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = Hrac uz je zabanovany.
+PERMANENT = trvaly
+BAN_FOR_MINUTES = Zabanovany na %s
+BAN_PERMANENT = Trvaly ban
+MSG_1 = Bol si zabanovany na tomto serveri!
+MSG_2 = Dovod: '%s'
+MSG_3 = Dlzka: '%s'
+MSG_4 = Tvoje SteamID: '%s'
+MSG_5 = Tvoja IP: '%s'
+MSG_6 = Zabanovany adminom: %s
+MSG_7 = Mozes sa stazovat na svoj ban na @ %s
+MSG_8 = Bol si zabanovany na tomto serveri adminom %s.
+MSG_9 = Si zabanovany na tomto serveri!
+MSG_10 = Si zabanovany permanentne.
+MSG_11 = Bol si zabanovany aspon raz predtym.
+MSG_12 = Zostava este %s z tvojho banu.
+MSG_13 = Zabanovana prezyvka: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Bol si zabanovany.</font><br><br><font color=^"black^">Dovod: %s<br>Dlzka: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Bol si zabanovany.</font><br><br><font color=^"black^">Dovod: %s<br>Dlzka: %s<br>SteamID: %s<br>Admin: %s</font>
+KICK_MESSAGE = Bol si ZABANOVANY. Skontroluj si konzolu.
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' bol zabanovany na '%s'.^n Dovod: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' bol trvale zabanovany.^n Dovod: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' bol zabanovany na '%s'.^n Dovod: '%s'^n Admin: %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' bol trvale zabanovany.^n Dovod: '%s'^n Admin: %s
+FLAGG_MESS_ERROR = Oznacovanie hraca %s neuspesne
+FLAGG_MESS = Oznacil si hraca %s
+UN_FLAGG_MESS = Odstranil si oznacenie hraca %s
+UN_FLAGG_MESS_ERROR = Odstranenie oznacenia hraca %s neuspesne
+FLAGGED = Pod dohladom
+FLAG_FOR_MINUTES = Oznacit na %s
+FLAG_PERMANENT = Oznacit natrvalo
+FLAGGED_PLAYER = Označený hráč(i): %s <%s> Dôvod: %s
+BLOCKING_DOUBLEBAN = Blokovanie dvojitého banu od <%s>  (i don't know what this do if you explain it to me i can translate better)
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <cas v minutach> <SteamID | prezyvka> <dovod>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = SteamID '%s' zabanovane uspesne (IP zalogovana). Hrac bude vyhodeny.
+STEAMID_IP_BANNED_SUCCESS = Hracova IP bola uspesne zabanovana. Hrac bude vyhodeny.
+BAN_LOG = %s<%d><%s><%s> zabanoval %s<%s> na %s (%i minut). Dovod: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> zabanoval %s<%s> Dlzka: TRVALY. Dovod: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = Ziadny hrac nenajdeny v zozname!
+BAN_DISCONNECTED_PLAYER_FAILED = Banovanie neuspesne!
+BAN_DISCONNECTED_PLAYER_SUCCESS = Hrac bol zabanovany!
+PLAYER_NOT_FOUND = Hráč %s sa nenašiel
+PLAYER_NOT_BANNED = SteamID / IP %s nie je zabanovana.
+TOO_MANY_BANS = SteamID / IP %s ma %d aktivnych banov, neda sa unbanovat.
+LOG_UNBAN = %s<%d><%s><%s> unbanoval %s
+UNBAN_CONSOLE = %s bol unbanovany
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans] Pripojenie zlyhalo!
+TQUERY_FAILED = [AMXBans] Dotaz zlyhal!
+TQUERY_ERROR = [AMXBans] Zretazeny dotaz zlyhal, umiestnenie: %d
+TQUERY_MSG = [AMXBans] Sprava: %s (%d)
+TQUERY_STATEMENT = [AMXBans] Supis dotazov: %s
+SQL_BANMOD_ONLINE = AMXBans %s je zapnute
+SQL_LOADED_STATIC_REASONS = Ziadne dovody neboli najdene v databaze. Boli nacitane staticke.
+SQL_LOADED_REASON = 1 dovod nacitany z databazy.
+SQL_LOADED_REASONS = %d dovody/ov nacitanych z databazy.
+
+[mn]
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Тоглогчын флаг
+ADMMENU_DISCONNECTED = AMXBans: Гарсан тоглогчид
+BANTIME_MENU = Баны хугацаа меню
+REASON_MENU = Баны шалтгаан меню
+BAN_MENU = Баны меню
+FLAGGING_MENU = Тоглогчын флаг
+BANDISCONNECTED_MENU = %d Сџџлийн тоглогч
+UNFLAG_PLAYER = Флаг авах
+UNFLAG_MENU = Тоглогч флагтай байна! Тохиргоо:
+FLAG_PLAYER_NEW = Шинэ флаг
+FLAGREASON_MENU = Шалтгаан-Флаг меню
+FLAGTIME_MENU = Флагтайм меню
+BT_BAN_KICK = Одоо банд
+BT_BAN_NEXTMAP = Энэ замын дараа банд
+BT_BAN_NEXTROUND = Энэ џеийн дараа банд
+UPDATE_MENU = Шинэчлэх меню (%d) хуудас %d
+NO_MENU_OPENED = Нээгдсэн меню алга 
+
+; ---- Ban reasons ----
+NO_REASONS = Шалтгаан олдсонгџй
+REASON_1 = Cheater
+REASON_2 = Laming
+REASON_3 = Swearing
+REASON_4 = Wallhack
+REASON_5 = Aimbot
+REASON_6 = Wallhack + Aimbot
+REASON_7 = Camper
+USER_REASON = Тодорхойгџй шалтгаан
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = Тоглогчын бандчихсан байна.
+PERMANENT = хязгааргүй
+BAN_FOR_MINUTES = %s минутаар
+BAN_PERMANENT = хязгааргүй бан
+MSG_1 = Таныг энэ сервер бандсан байна!
+MSG_2 = Шалтгаан: '%s'
+MSG_3 = Хугацаа: '%s'
+MSG_4 = Таны SteamID: '%s'
+MSG_5 = Таны IP: '%s'
+MSG_6 = Бандсан админ: %s
+MSG_7 = Санал гомдолоо игээх @ %s 
+MSG_8 = Таныг %s админ энэ серверт бандсан байна.
+MSG_9 = Таныг энэ сервер бандсан байна!
+MSG_10 = Та хязгааргүй бандуулсан байна.
+MSG_11 = Та өмнө нь хэсэг  бандуулж байсан.
+MSG_12 = Танд %s бан џлдсэн.
+MSG_13 = Бандсан хоч: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Та бандууллаа.</font><br><br><font color=^"black^">Шалтгаан: %s<br>Хугацаа: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Та бандууллаа.</font><br><br><font color=^"black^">Шалтгаан: %s<br>Хугацаа: %s<br>SteamID: %s<br>Админ: %s</font>
+KICK_MESSAGE = Та бандуулсан байна. Консолоо шалгана уу.
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' got banned for '%s'.^n Reason: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' got banned permanent.^n Reason: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' бандуулсан '%s'.^n Шалтгаан: '%s'^n Админ: %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' бандуулсан.^n Шалтгаан: '%s'^n Админ: %s
+FLAGG_MESS_ERROR = %s тоглогчыг флаг хийж чадсагџй
+FLAGG_MESS = Та %s тоглогчыг флаг хийлээ
+UN_FLAGG_MESS = Та %s тоглогчын флагыг авлаа
+UN_FLAGG_MESS_ERROR = %s флагыг авч чадсагнџй
+FLAGGED = Ашиглаж байна
+FLAG_FOR_MINUTES = %s флаг
+FLAG_PERMANENT = Хязгааргџй флаг
+FLAGGED_PLAYER = Флагтай тоглогчид: %s <%s> Шалтгаан: %s
+BLOCKING_DOUBLEBAN = <%s> давхар бандсан
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <Хугацаа минуутаар> <SteamID | Нэр> <Шалтгаан>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = SteamID '%s' амжилттай бандлаа (IP бџртгэгдсэн). Тоглогчыг киклэж байна.
+STEAMID_IP_BANNED_SUCCESS = Тоглогчыг Ip-аар амжилттай бандлаа. Тоглогчыг киклэж байна.
+BAN_LOG = %s<%d><%s><%s> бандуулаа %s<%s>, %s (%i минутаар). Шалтгаан: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> бандууллаа %s<%s> Хугацаа: ХЯЗГААРГџЙ. Шалтгаан: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = Жагсаалтанд тоглогч олдсонгџй!
+BAN_DISCONNECTED_PLAYER_FAILED = Бандаж чадсангџй!
+BAN_DISCONNECTED_PLAYER_SUCCESS = Тоглогчыг бандлаа!
+PLAYER_NOT_FOUND = Тоглогч %s олдсонгүй
+PLAYER_NOT_BANNED = SteamID / IP %s is not banned.
+TOO_MANY_BANS = SteamID / IP %s has %d active bans, cannot unban.
+LOG_UNBAN = %s<%d><%s><%s> unbanned %s
+UNBAN_CONSOLE = %s has been unbanned
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans] Холбогдож чадсангүй!
+TQUERY_FAILED = [AMXBans] Кверийн алдаа!
+TQUERY_ERROR = [AMXBans] Трид кверийн алдаа, Байрлал: %d
+TQUERY_MSG = [AMXBans] Мессеж: %s (%d)
+TQUERY_STATEMENT = [AMXBans] Квери: %s
+SQL_BANMOD_ONLINE = AMXBans %s  онлайн байна
+SQL_LOADED_STATIC_REASONS = ӨС-д шалтгаан олдсонгүй. Тогтмол шалтгаануудыг уншлаа.
+SQL_LOADED_REASON = 1 шалтгаан ӨС-аас уншлаа.
+SQL_LOADED_REASONS = %d шалтгаан ӨС-аас уншлаа.
+
+[bg]
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Флагване на играчи
+ADMMENU_DISCONNECTED = AMXBans: Излезли играчи
+BANTIME_MENU = Време за бан меню
+REASON_MENU = Бан причинно меню
+BAN_MENU = Бан меню
+FLAGGING_MENU = Флагване на играч
+BANDISCONNECTED_MENU = Последните %d играчи
+UNFLAG_PLAYER = Премахни флага
+UNFLAG_MENU = Играчът вече е флагнат! Опции:
+FLAG_PLAYER_NEW = Сложи нов флаг
+FLAGREASON_MENU = Флаг-причинно Meню
+FLAGTIME_MENU = Меню за време на флагване
+BT_BAN_KICK = Незабавен бан
+BT_BAN_NEXTMAP = Бан след свършване на картата
+BT_BAN_NEXTROUND = Бан след този рунд
+UPDATE_MENU = Ъпдейт меню (%d) Страница %d
+NO_MENU_OPENED = Няма отворено меню 
+
+; ---- Ban reasons ----
+NO_REASONS = Не бе намерена причина
+REASON_1 = Чийтване
+REASON_2 = Ламеене
+REASON_3 = Псуване
+REASON_4 = Wallhack
+REASON_5 = Aimbot
+REASON_6 = Wallhack + Aimbot
+REASON_7 = Чакал
+USER_REASON = Причина, избрана от потребителя
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = Играчът вече е баннат.
+PERMANENT = перманентен
+BAN_FOR_MINUTES = Бан за %s
+BAN_PERMANENT = Перманентен бан
+MSG_1 = Вие бяхте баннат от този сървър!
+MSG_2 = Причина: '%s'
+MSG_3 = Продължителност: '%s'
+MSG_4 = Вашето SteamID: '%s'
+MSG_5 = Вашето IP: '%s'
+MSG_6 = Баннат от администратор: %s
+MSG_7 = Можете да се оплачете за бана Ви на @ %s
+MSG_8 = Вие бяхте баннат от този сървър от администратор %s.
+MSG_9 = Вие сте баннат от този сървър!
+MSG_10 = Вие сте перманентно баннат.
+MSG_11 = Вие сте бил баннат най-малко един път преди това.
+MSG_12 = Има %s оставащи от Вашия бан.
+MSG_13 = Баннат прякор: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Вие бяхте баннат.</font><br><br><font color=^"black^">Причина: %s<br>Продължителност: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Вие бяхте баннат.</font><br><br><font color=^"black^">Причина: %s<br>Продължителност: %s<br>SteamID: %s<br>Администратор: %s</font>
+KICK_MESSAGE = Вие сте баннат! Вижте си конзолата.
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' бе баннат за '%s'.^n Причина: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' бе баннат завинаги.^n Причина: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' бе баннат за '%s'.^n Причина: '%s'^n Администратор: %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' бе баннат завинаги.^n Причина: '%s'^n Администратор: %s
+FLAGG_MESS_ERROR = Флагването на играча %s се провали
+FLAGG_MESS = Вие флагнахте играч %s
+UN_FLAGG_MESS = Премахнахте флага на играч %s
+UN_FLAGG_MESS_ERROR = Премахването на флаг на играч %s се провали
+FLAGGED = Под наблюдение
+FLAG_FOR_MINUTES = Флаг за %s
+FLAG_PERMANENT = Перманентен флаг
+FLAGGED_PLAYER = Флагнат(и) играч(и): %s <%s> Причина: %s
+BLOCKING_DOUBLEBAN = Блокиране на двойния бан от <%s>
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <време в минути> <SteamID | прякор> <причина>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = SteamID '%s' баннато успешно (IP е логнато). Играчът бе изритан.  
+STEAMID_IP_BANNED_SUCCESS = IP-то на играча бе успешно баннато. Играчът бе изритан.  
+BAN_LOG = %s<%d><%s><%s> бе баннат %s<%s> за %s (%i Минути). Причина: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> баннат %s<%s> Продължителност: ЗАВИНАГИ. Причина: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = НЕ са намерени играчи в листата!
+BAN_DISCONNECTED_PLAYER_FAILED = Банването се провали!
+BAN_DISCONNECTED_PLAYER_SUCCESS = Играчът бе баннат!
+PLAYER_NOT_FOUND = Играчът %s не беше намерен
+PLAYER_NOT_BANNED = SteamID / IP %s не е баннато.
+TOO_MANY_BANS = SteamID / IP %s има %d активни бана и премахването на този бан не може да бъде извършено.
+LOG_UNBAN = %s<%d><%s><%s> премахна бана на %s
+UNBAN_CONSOLE = банът на %s беше премахнат
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans] Връзката провалена!
+TQUERY_FAILED = [AMXBans] Заявката провалена!
+TQUERY_ERROR = [AMXBans] Грешка в заявката, място: %d
+TQUERY_MSG = [AMXBans] Съобщение: %s (%d)
+TQUERY_STATEMENT = [AMXBans] Състояние на заявката: %s
+SQL_BANMOD_ONLINE = AMXBans %s е онлайн
+SQL_LOADED_STATIC_REASONS = Няма намерени причини в базата данни. Статични причини са заредени вместо тях.
+SQL_LOADED_REASON = 1 причина е заредена от базата данни.
+SQL_LOADED_REASONS = %d причини са заредени от базата данни.
+
+[ua]
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Помічені гравці
+ADMMENU_DISCONNECTED = AMXBans: Від'єднанні гравці
+BANTIME_MENU = Вибір часу бана
+REASON_MENU = Вибір причини бана
+BAN_MENU = Меню бана
+FLAGGING_MENU = Позначити гравця
+BANDISCONNECTED_MENU = Останні %d гравців(а) 
+UNFLAG_PLAYER =  Видалити позначку
+UNFLAG_MENU = Гравець уже позначений! Налаштування:
+FLAG_PLAYER_NEW = Встановити нову позначку
+FLAGREASON_MENU = Причини
+FLAGTIME_MENU = Час позначок
+BT_BAN_KICK =  РАПТОВИЙ бан
+BT_BAN_NEXTMAP = Бан після цієї карти
+BT_BAN_NEXTROUND = Бан після цього раунду
+UPDATE_MENU = Оновити меню (%d) Сторінка %d
+NO_MENU_OPENED = Меню не відкрито
+
+; ---- Ban reasons ----
+NO_REASONS = Причини бана не знайдені.
+REASON_1 = Чітер
+REASON_2 = Ламер
+REASON_3 = Мат / образи
+REASON_4 = Валлхак
+REASON_5 = Аім
+REASON_6 = Валлхак + Аім
+REASON_7 = Кемпер
+USER_REASON = Інша причина
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = Гравця вже забанено
+PERMANENT = назавжди
+BAN_FOR_MINUTES = Бан на %s
+BAN_PERMANENT = Бан назавжди
+MSG_1 = Вас було забанено на цьому сервері! 
+MSG_2 = Причина: '%s'
+MSG_3 = Тривалість: '%s'
+MSG_4 = Ваш SteamID: '%s'
+MSG_5 = Ваш IP: '%s'
+MSG_6 = Адміністратор: %s
+MSG_7 = Ви можете подати апеляцію @ %s
+MSG_8 = Вас було забанено на цьому сервері адміном %s.
+MSG_9 = Ви забанені на цьому сервері!
+MSG_10 = Ви забанені назавжди.
+MSG_11 = Ви були забанені більше 1 разу.
+MSG_12 = Залишилось %s до закінчення бана.
+MSG_13 = Нік: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Вас було забанено.</font><br><br><font color=^"black^">Причина: %s<br>Тривалість: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Вы были забанены.</font><br><br><font color=^"black^">Причины: %s<br>Тривалість: %s<br>SteamID: %s<br>Адміністратор: %s</font>
+KICK_MESSAGE = Вас КІКНУЛИ З СЕРВЕРА. Перевірте консоль. 
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' було забанено на '%s'.^n Причина: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' було забанено НАЗАВЖДИ.^n Причина: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' було забанено на '%s'.^n Причина: '%s'^n Адміном: %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' було забанено назавжди.^n Причина: '%s'^n Адміном: %s
+FLAGG_MESS_ERROR = Не вдалося позначити гравця %s
+FLAGG_MESS = Ви позначили гравця %s
+UN_FLAGG_MESS =  Ви видалили позначку у гравця %s
+UN_FLAGG_MESS_ERROR = Видалення позначки у гравця %s не вдалося 
+FLAGGED = Під наглядом
+FLAG_FOR_MINUTES = Позначити на %s
+FLAG_PERMANENT = Позначити назавжди
+FLAGGED_PLAYER = Помічений гравець: %s <%s> Причина: %s
+BLOCKING_DOUBLEBAN = Заблокован подвійний бан від <%s>
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <час у хвилинах> <SteamID | нік> <причина>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = SteamID '%s' успішно забанено (IP записаний). Гравець буде видалений з сервера.
+STEAMID_IP_BANNED_SUCCESS =  Гравця успішно забанено по IP. Гравець буде видалений з сервера.
+BAN_LOG = %s<%d><%s><%s> забанено %s<%s> на %s (%i хвилин). Причина: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> забанено %s<%s> Тривалість: НАЗАВЖДИ. Причина: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = Гравці відсутні! 
+BAN_DISCONNECTED_PLAYER_FAILED = Помилка при прописуванні бана!
+BAN_DISCONNECTED_PLAYER_SUCCESS =  Гравця забанено! 
+PLAYER_NOT_FOUND = Гравець %s не знайден
+PLAYER_NOT_BANNED = SteamID / IP %s is not banned.
+TOO_MANY_BANS = SteamID / IP %s has %d active bans, cannot unban.
+LOG_UNBAN = %s<%d><%s><%s> unbanned %s
+UNBAN_CONSOLE = %s has been unbanned
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans] Помилка при з'єднанні!
+TQUERY_FAILED = [AMXBans] Помилка при запиті!
+TQUERY_ERROR = [AMXBans] Помилка в запиті, рядок: %d
+TQUERY_MSG = [AMXBans] Повідомлення: %s (%d)
+TQUERY_STATEMENT = [AMXBans] Виконання запиту: %s
+SQL_BANMOD_ONLINE = AMXBans %s працює!
+SQL_LOADED_STATIC_REASONS = Не знайдено причин банів в БД. Завантажені стандартні.
+SQL_LOADED_REASON = 1 причина бана завантажена з БД.
+SQL_LOADED_REASONS = %d причин(а) банів(а) завантажено(а) з БД.
+
+[bp]
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Marcacoes dos jogadores
+ADMMENU_DISCONNECTED = AMXBans: Jogadores desconectados
+BANTIME_MENU = Rempo do ban
+REASON_MENU = Razao do ban
+BAN_MENU = Menu de bans
+FLAGGING_MENU = Marcar jogador
+BANDISCONNECTED_MENU = Os ultimos %d jogadores
+UNFLAG_PLAYER = Retirar marcacao
+UNFLAG_MENU = Jogador ja esta marcado! Opcoes:
+FLAG_PLAYER_NEW = Escolher nova marcacao
+FLAGREASON_MENU = Razao de marcacao
+FLAGTIME_MENU = Tempo da marcacao
+BT_BAN_KICK = Banir instantaneamente
+BT_BAN_NEXTMAP = Banir apos este mapa
+BT_BAN_NEXTROUND = Banir apos este round
+UPDATE_MENU = Atualizar Menu (%d) Pagina %d
+NO_MENU_OPENED = Menu nao aberto
+
+; ---- Ban reasons ----
+NO_REASONS = Nenhuma razao encontrada
+REASON_1 = Cheater
+REASON_2 = Reclamando
+REASON_3 = Xingando
+REASON_4 = Wallhack
+REASON_5 = Aimbot
+REASON_6 = Wallhack + Aimbot
+REASON_7 = Camper
+USER_REASON = Razao customizada
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = O jogador ja esta banido.
+PERMANENT = permanente
+BAN_FOR_MINUTES = Banir por %s
+BAN_PERMANENT = Ban permanente
+MSG_1 = Voce foi banido desse servidor!
+MSG_2 = Razao: '%s'
+MSG_3 = Duracao: '%s'
+MSG_4 = Seu SteamID: '%s'
+MSG_5 = Seu IP: '%s'
+MSG_6 = Banido pelo Admin: %s
+MSG_7 = Voce pode reclamar de seu ban em %s
+MSG_8 = Voce foi banido desse servidor pelo admin %s.
+MSG_9 = Voce esta banido desse servidor!
+MSG_10 = Voce esta banido permanentemente.
+MSG_11 = Voce ja foi banido ao menos uma vez.
+MSG_12 = Ainda ha %s restantes do seu ban.
+MSG_13 = Apelido quando banido: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Voce foi banido.</font><br><br><font color=^"black^">Razao: %s<br>Duracao: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Voce foi banido.</font><br><br><font color=^"black^">Razao: %s<br>Duracao: %s<br>SteamID: %s<br>Admin: %s</font>
+KICK_MESSAGE = Voce foi BANIDO. Veja seu console.
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' foi banido por '%s'.^n Razao: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' foi banido permanentemente.^n Razao: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' foi banido por '%s'.^n Razao: '%s'^n Admin: %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' foi banido permanentemente.^n Razao: '%s'^n Admin: %s
+FLAGG_MESS_ERROR = Marcacao do jogador %s falhou
+FLAGG_MESS = Voce marcou o jogador %s
+UN_FLAGG_MESS = Voce removeu a marcacao do jogador %s
+UN_FLAGG_MESS_ERROR = Remocao de marcacao do jogador %s falhou
+FLAGGED = Sob observacao
+FLAG_FOR_MINUTES = Marcar por %s
+FLAG_PERMANENT = Marcar permanentemente
+FLAGGED_PLAYER = Jogador(es) Marcado(s): %s <%s> Motivo: %s
+BLOCKING_DOUBLEBAN = Bloquear duploban de <%s>
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <tempo em minutos> <SteamID | apelido> <razao>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = SteamID '%s' foi banido com sucesso. (IP guardado). O jogador sera kickado.
+STEAMID_IP_BANNED_SUCCESS = IP banido com sucesso. O jogador sera kickado.
+BAN_LOG = %s<%d><%s><%s> baniu %s<%s> por %s (%i minutos). Razao: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> banido %s<%s> Duracao: PERMANENTE. Razao: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = Nenhum jogador encontrado na lista!
+BAN_DISCONNECTED_PLAYER_FAILED = O ban falhou!
+BAN_DISCONNECTED_PLAYER_SUCCESS = O jogador foi banido com sucesso!
+PLAYER_NOT_FOUND = Jogador %s nao foi encontrado
+PLAYER_NOT_BANNED = SteamID / IP %s nao esta banida.
+TOO_MANY_BANS = SteamID / IP %s tem %d bans ativo, nao podem tirar o ban.
+LOG_UNBAN = %s<%d><%s><%s> desbanido %s
+UNBAN_CONSOLE = %s foi bem desbanid
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans] A conexao falhou!
+TQUERY_FAILED = [AMXBans] A consulta falhou!
+TQUERY_ERROR = [AMXBans] Erro na consulta: %d
+TQUERY_MSG = [AMXBans] Mensagem: %s (%d)
+TQUERY_STATEMENT = [AMXBans] Consulta: %s
+SQL_BANMOD_ONLINE = AMXBans %s esta online
+SQL_LOADED_STATIC_REASONS = Nenhuma razao de ban encontrada. As razoes estaticas foram carregadas.
+SQL_LOADED_REASON = 1 razao carregada do banco de dados.
+SQL_LOADED_REASONS = %d razoes carregadas do banco de dados.
+
+[pt_PT]
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Marcações dos Jogadores
+ADMMENU_DISCONNECTED = AMXBans: Jogadores desconectados
+BANTIME_MENU = Menu de tempo de ban
+REASON_MENU = Menu de Motivos de ban
+BAN_MENU = Menu de Ban
+FLAGGING_MENU = Marcar Jogador
+BANDISCONNECTED_MENU = Os ultimos %d Jogadores
+UNFLAG_PLAYER = Remover marca
+UNFLAG_MENU = Jogador ja se encontra marcado! Opções:
+FLAG_PLAYER_NEW = Definir uma nova marcação
+FLAGREASON_MENU = Menu Marcação-Motivo
+FLAGTIME_MENU = Menu de marcação do tempo
+BT_BAN_KICK = Ban instantaneo
+BT_BAN_NEXTMAP = Banir depois deste mapa
+BT_BAN_NEXTROUND = Banir depois desta ronda 
+UPDATE_MENU = Actualizar Menu (%d) Pagina %d
+NO_MENU_OPENED = Menu nao aberto
+
+; ---- Ban reasons ----
+NO_REASONS = Motivos não encontrados
+REASON_1 = Cheater
+REASON_2 = Laming
+REASON_3 = Swearing
+REASON_4 = Wallhack
+REASON_5 = Aimbot
+REASON_6 = Wallhack + Aimbot
+REASON_7 = Camper
+USER_REASON = Motivo definida pelo o user
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = Jogador ja se encontra banido.
+PERMANENT = permanente
+BAN_FOR_MINUTES = Ban por %s
+BAN_PERMANENT = Ban Permanente
+MSG_1 = Voce foi banido deste Servidor!
+MSG_2 = Motivo: '%s'
+MSG_3 = Duração: '%s'
+MSG_4 = Sua SteamID: '%s'
+MSG_5 = Seu IP: '%s'
+MSG_6 = Banido por o Admin: %s
+MSG_7 = Você pode reclamar sobre o seu ban @ %s
+MSG_8 = Você foi banido deste Servidor por o Admin %s.
+MSG_9 = Voce esta banido deste Servidor!
+MSG_10 = Você está banido permanente.
+MSG_11 = Voce esteve banido pelo menos uma vez antes.
+MSG_12 = Há %s restantes do seu ban.
+MSG_13 = Nickname Banido: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Voce foi banido.</font><br><br><font color=^"black^">Motivo: %s<br>Duração: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Voce foi banido.</font><br><br><font color=^"black^">Motivo: %s<br>Duração: %s<br>SteamID: %s<br>Admin: %s</font>
+KICK_MESSAGE = Vocd esta BANIDO. Verifique a sua consola
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' fui banido por '%s'.^n Motivo: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' foi banido permanente.^n Motivo: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' foi banido por '%s'.^n Motivo: '%s'^n Admin: %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' foi banido permanente.^n Motivo: '%s'^n Admin: %s
+FLAGG_MESS_ERROR = Marcação do jogador %s falhou
+FLAGG_MESS = Voce marcou jogador %s
+UN_FLAGG_MESS = Voce removeu a marca do jogador %s
+UN_FLAGG_MESS_ERROR = Remoção da marca do jogador %s falhou
+FLAGGED = Sobre observação
+FLAG_FOR_MINUTES = Marca para %s
+FLAG_PERMANENT = Marcar permanente
+FLAGGED_PLAYER = Jogador(s) Marcados: %s <%s> Reason: %s
+BLOCKING_DOUBLEBAN = Bloquear duploban de <%s>
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <Tempo em minutos> <SteamID | Nickname> <Motivo>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = SteamID '%s' banido com sucesso (IP registrado). Jogador foi kickado.
+STEAMID_IP_BANNED_SUCCESS = Ip dos jogadores banidos com sucesso. Jogador foi kickado.
+BAN_LOG = %s<%d><%s><%s> foi banido %s<%s> por %s (%i Minutos). Motivo: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> banido %s<%s> Duration: PERMANENTE. Motivo: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = Jogadores não encontrados na lista!
+BAN_DISCONNECTED_PLAYER_FAILED = Ban falhou!
+BAN_DISCONNECTED_PLAYER_SUCCESS = Jogador foi banido!
+PLAYER_NOT_FOUND = Jogador %s nao foi encontrado
+PLAYER_NOT_BANNED = SteamID / IP %s is not banned.
+TOO_MANY_BANS = SteamID / IP %s has %d active bans, cannot unban.
+LOG_UNBAN = %s<%d><%s><%s> unbanned %s
+UNBAN_CONSOLE = %s has been unbanned
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans] Ligação falhou
+TQUERY_FAILED = [AMXBans] Pergunta Falhou!
+TQUERY_ERROR = [AMXBans] Threaded Query Error, Lugar: %d
+TQUERY_MSG = [AMXBans] Mensagem: %s (%d)
+TQUERY_STATEMENT = [AMXBans] Afirmação da pergunta: %s
+SQL_BANMOD_ONLINE = AMXBans %s está online
+SQL_LOADED_STATIC_REASONS = Motivos não encontrados na base de dados. Motivos estáticos foram carregados em vez.
+SQL_LOADED_REASONS = %d Motivos Carregados a partir da Base de Dados.
+SQL_LOADED_REASON =1 motivo carregado a partir da Base de Dados1 Reason loaded from Database.
+
+[fi]
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Pelaajien merkintä
+ADMMENU_DISCONNECTED = AMXBans: Poislähteneet pelaajat
+BANTIME_MENU = Banniajan valikko
+REASON_MENU = Bannaussyyn valikko
+BAN_MENU = Bannivalikko
+FLAGGING_MENU = Merkitse pelaaja
+BANDISCONNECTED_MENU = Viimeiset %d pelaajaa
+UNFLAG_PLAYER = Poista merkintä
+UNFLAG_MENU = Pelaaja on jo merkitty! Vaihtoehdot:
+FLAG_PLAYER_NEW = Tee uusi merkintä
+FLAGREASON_MENU = Merkintäsyyn valikko
+FLAGTIME_MENU = Merkintäaikojen valikko
+BT_BAN_KICK = Bannaa heti
+BT_BAN_NEXTMAP = Bannaa tämän mapin jälkeen
+BT_BAN_NEXTROUND = Bannaa tämän kierroksen jälkeen
+UPDATE_MENU = Update Menu (%d) Page %d
+NO_MENU_OPENED = No Menu Opened
+
+; ---- Ban reasons ----
+NO_REASONS = Syitä ei loytynyt
+REASON_1 = Huijaaja
+REASON_2 = Pelleily
+REASON_3 = Kiroilu
+REASON_4 = Wallhack
+REASON_5 = Aimbot
+REASON_6 = Wallhack + Aimbot
+REASON_7 = Campaaja
+USER_REASON = Käyttäjän oma syy
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = Pelaaja on jo bannatty.
+PERMANENT = pysyvä
+BAN_FOR_MINUTES = Banni %s ajaksi
+BAN_PERMANENT = Pysyvä banni
+MSG_1 = Sinut on bannatty tältä palvelimelta!
+MSG_2 = Syy: '%s'
+MSG_3 = Kesto: '%s'
+MSG_4 = SteamID:si: '%s'
+MSG_5 = IP-osoitteesi: '%s'
+MSG_6 = Bannaaja: %s
+MSG_7 = Voit valittaa bannistasi: %s
+MSG_8 = Sinut on bannatty tältä palvelimelta adminin %s toimesta.
+MSG_9 = Sinut on bannatty tältä palvelimelta!
+MSG_10 = Sinut on bannatty pysyvästi.
+MSG_11 = Sinut on bannatty ainakin kerran aiemmin.
+MSG_12 = Banniasi on %s jäljellä.
+MSG_13 = Bannatty nimi: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Sinut on bannatty.</font><br><br><font color=^"black^">Syy: %s<br>Kesto: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Sinut on bannatty.</font><br><br><font color=^"black^">Syy: %s<br>Kesto: %s<br>SteamID: %s<br>Admin: %s</font>
+KICK_MESSAGE = Sinut on bannatty! Katso konsoliisi.
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' bannattiin '%s' ajaksi.^n Syy: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' bannattiin pysyvästi.^n Syy: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' bannattiin'%s' ajaksi.^n Syy: '%s'^n Admin: %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' bannattiin pysyvasti.^n Syy: '%s'^n Admin: %s
+FLAGG_MESS_ERROR = Pelaajan %s merkintä epäonnistui
+FLAGG_MESS = Merkitsit pelaajan %s
+UN_FLAGG_MESS = Poistit pelaajan %s merkinnän
+UN_FLAGG_MESS_ERROR = Merkinnan poisto pelaajalta %s epäonnistui
+FLAGGED = Tarkkailun alla
+FLAG_FOR_MINUTES = Pelaajan %s merkintä
+FLAG_PERMANENT = Pysyvä merkintä
+FLAGGED_PLAYER = Flagged Player(s): %s <%s> Reason: %s
+BLOCKING_DOUBLEBAN = Blocking doubleban from <%s>
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <aika minuutteina> <SteamID | nimi> <syy>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = SteamID '%s' bannatty onnistuneesti (IP laitettu muistiin). Pelaaja potkitaan ulos.
+STEAMID_IP_BANNED_SUCCESS = Pelaajan IP-osoite bannattiin onnistuneesti. Pelaaja potkitaan ulos.
+BAN_LOG = %s<%d><%s><%s> bannasi pelaajan %s<%s> %s ajaksi (%i minuuttia). Syy: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> bannasi pelaajan %s<%s.> Kesto: PYSYVÄ. Syy: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = Listalta ei loytynyt pelaajia!
+BAN_DISCONNECTED_PLAYER_FAILED = Bannaus epäonnistui!
+BAN_DISCONNECTED_PLAYER_SUCCESS = Pelaaja bannattiin!
+PLAYER_NOT_FOUND = Player %s was not found
+PLAYER_NOT_BANNED = SteamID / IP %s is not banned.
+TOO_MANY_BANS = SteamID / IP %s has %d active bans, cannot unban.
+LOG_UNBAN = %s<%d><%s><%s> unbanned %s
+UNBAN_CONSOLE = %s has been unbanned
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans] Yhdistäminen epäonnistui!
+TQUERY_FAILED = [AMXBans] Tiedustelu epäonnistui!
+TQUERY_ERROR = [AMXBans] Säietetyn tiedustelun virhe, sijainti: %d
+TQUERY_MSG = [AMXBans] Viesti: %s (%d)
+TQUERY_STATEMENT = [AMXBans] Tiedustelun ilmoitus: %s
+SQL_BANMOD_ONLINE = AMXBans %s on toiminnassa
+SQL_LOADED_STATIC_REASONS = Syitä ei loytynyt tietokannasta, sen sijaan ladattiin muuttumattomat syyt.
+SQL_LOADED_REASON = 1 syy ladattiin tietokannasta.
+SQL_LOADED_REASONS = %d syytä ladattiin tietokannasta.
+
+[fr]
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Marquage du joueur
+ADMMENU_DISCONNECTED = AMXBans: Joueurs Deconnectes
+BANTIME_MENU = Menu  des temps de ban
+REASON_MENU = Menu des raisons de ban
+BAN_MENU = Menu de Ban
+FLAGGING_MENU = Marquer un joueur
+BANDISCONNECTED_MENU = Les derniers Joueurs %d 
+UNFLAG_PLAYER = Enlever le Marquage
+UNFLAG_MENU = Le joueur est deja Marque! Options:
+FLAG_PLAYER_NEW = Ajouter un nouveau Marqueur
+FLAGREASON_MENU = Menu des Raisons du marquage
+FLAGTIME_MENU = Menu des temps de marquage
+BT_BAN_KICK = Bannir instantanement
+BT_BAN_NEXTMAP = Banir apres cette map
+BT_BAN_NEXTROUND = Bannir apres ce round
+UPDATE_MENU = Rafraichir le menu (%d) Page %d
+NO_MENU_OPENED = Pas de menu ouvert
+
+; ---- Ban reasons ----
+NO_REASONS = Pas de Raisons trouvees
+REASON_1 = Cheater
+REASON_2 = Comportement incorrect
+REASON_3 = Insultes
+REASON_4 = Wallhack
+REASON_5 = Aimbot
+REASON_6 = Wallhack et Aimbot
+REASON_7 = Campe abusive
+USER_REASON = Raison definie par l utilisateur
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = Le joueur est deja banni.
+PERMANENT = permanent
+BAN_FOR_MINUTES = Banni pour %s
+BAN_PERMANENT = Ban Permanent
+MSG_1 = Vous avez ete banni de ce serveur!
+MSG_2 = Raison: '%s'
+MSG_3 = Duree: '%s'
+MSG_4 = Votre SteamID: '%s'
+MSG_5 = Votre IP: '%s'
+MSG_6 = Banni par l'admin: %s
+MSG_7 = Vous pouvez vous plaindre concernant votre ban @ %s
+MSG_8 = Vous avez ete banni de ce serveur par l'admin %s.
+MSG_9 = Vous etes banni de ce serveur!
+MSG_10 = Vous etes banni de maniere permanente.
+MSG_11 = Vous avez ete banni au moins une fois auparavant.
+MSG_12 = Il y a %s traces de votre ban.            ////////////////////////////
+MSG_13 = Pseudo du banni: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Vous avez ete banni.</font><br><br><font color=^"black^">Raison: %s<br>Duree: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Vous avez ete banni.</font><br><br><font color=^"black^">Raison: %s<br>Duree: %s<br>SteamID: %s<br>Admin: %s</font>
+KICK_MESSAGE = Vous etes BANNI. Verifiez votre console.
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' a ete banni pour '%s'.^n Raison: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' a ete banni de maniere permanente.^n Raison: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' a ete banni pour '%s'.^n Raison: '%s'^n Admin: %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' a ete banni de maniere permanente.^n Raison: '%s'^n Admin: %s
+FLAGG_MESS_ERROR = Echec du marquage du joueur %s 
+FLAGG_MESS = Vous avez marque le joueur %s
+UN_FLAGG_MESS = Vous avez supprime le marquage du joueur %s
+UN_FLAGG_MESS_ERROR = Echec de suppression du marquage du joueur %s 
+FLAGGED = Sous observation
+FLAG_FOR_MINUTES = Marquer pour %s
+FLAG_PERMANENT = Marquer de maniere permanente
+FLAGGED_PLAYER = Joueur(s) sous surveillance: %s <%s> Raison: %s
+BLOCKING_DOUBLEBAN = Double ban bloque pour <%s>
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <Temps en Minutes> <SteamID | Pseudo> <Raison>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = Le SteamID '%s' a ete banni avec succes (IP logguee). Le joueur va etre kicke.
+STEAMID_IP_BANNED_SUCCESS = L IP du joueur a ete banni avec succes. Le joueur va etre kicke.
+BAN_LOG = %s<%d><%s><%s> a banni %s<%s> pour %s (%i Minutes). Raison: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> a banni %s<%s> Duree: PERMANENT. Raison: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = Aucun joueur n a ete trouvee dans la Liste!
+BAN_DISCONNECTED_PLAYER_FAILED = Echec du ban!
+BAN_DISCONNECTED_PLAYER_SUCCESS = Le joueur a ete banni!
+PLAYER_NOT_FOUND = Le joueur %s n'a pas ete trouve
+PLAYER_NOT_BANNED = SteamID / IP %s n'est pas banni.
+TOO_MANY_BANS = SteamID / IP %s possede %d ban(s) actif(s), et ne peut etre debanni.
+LOG_UNBAN = %s<%d><%s><%s> a debanni %s
+UNBAN_CONSOLE = %s a ete debanni
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans] Echec de la connexion!
+TQUERY_FAILED = [AMXBans] Echec de la requete!
+TQUERY_ERROR = [AMXBans] Erreur de la requete passee, Place: %d 
+TQUERY_MSG = [AMXBans] Message: %s (%d)
+TQUERY_STATEMENT = [AMXBans] Etat, Instruction de la requete: %s
+SQL_BANMOD_ONLINE = AMXBans %s est actif
+SQL_LOADED_STATIC_REASONS = Aucune raison n a ete trouvee dans la bdd. Les raisons statiques ont ete chargees a la place.
+SQL_LOADED_REASON = 1 Raison a ete chargee a partir de la bdd.
+SQL_LOADED_REASONS = %d raisons ont ete chargees a partir de la bdd.
+
+[lt]
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Zaideju-Zymejimas
+ADMMENU_DISCONNECTED = AMXBans: Atsijunge zaidejai
+BANTIME_MENU = Banu laiku meniu
+REASON_MENU = Banu priezasciu Meniu
+BAN_MENU = Banu meniu
+FLAGGING_MENU = Pazymeti zaideja
+BANDISCONNECTED_MENU = The last %d Players
+UNFLAG_PLAYER = Nuimti zyma
+UNFLAG_MENU = Zaidejas jau yra pazymetas! Pasirinkimai:
+FLAG_PLAYER_NEW = Nustatyti nauja zyma
+FLAGREASON_MENU = Zymejimu-priezasciu meniu
+FLAGTIME_MENU = Zymejimo laiko meniu
+BT_BAN_KICK = Uzbaninti iskarto
+BT_BAN_NEXTMAP = Uzbaninti po sito zemelapio
+BT_BAN_NEXTROUND = Uzbaninti po sito roundo
+UPDATE_MENU = Atnaujinti meniu (%d) puslapi %d
+NO_MENU_OPENED = Nera atidaryto meniu 
+
+; ---- Ban reasons ----
+NO_REASONS = Priezasciu nerasta
+REASON_1 = Cyteris
+REASON_2 = Laminimas
+REASON_3 = Keikimasis
+REASON_4 = Wallhackas
+REASON_5 = Aimbotas
+REASON_6 = Wallhackas + Aimbotas
+REASON_7 = Camperis
+USER_REASON = Naudotojo nustatyta priezastis
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = Zaidejas jau yra uzbanintas.
+PERMANENT = amzinas
+BAN_FOR_MINUTES = Baninti ant %s
+BAN_PERMANENT = Amzinas banas
+MSG_1 = Tu buvai uzbanintas sitame serveryje!
+MSG_2 = Priezastis: '%s'
+MSG_3 = Laikotarpis: '%s'
+MSG_4 = Tavo SteamID: '%s'
+MSG_5 = Tavo IP: '%s'
+MSG_6 = Tave uzbanino admina: %s
+MSG_7 = Tu gali apskusti savo bana @ %s
+MSG_8 = Tave uzbanino is sito serverio adminas %s.
+MSG_9 = Tu esi uzbanintas is sito serverio!
+MSG_10 = Tu esi uzbanintas amzinai.
+MSG_11 = Tu buvai uzbanintas bent viena karta anksciau.
+MSG_12 = %s like iki tavo bano pabaigos.
+MSG_13 = Uzbanintas slapyvardis: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Tu buvai uzbanintas.</font><br><br><font color=^"black^">Priezastis: %s<br>Laikotarpis: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Tu buvai uzbanintas.</font><br><br><font color=^"black^">Priezastis: %s<br>Laikotarpis: %s<br>SteamID: %s<br>Adminas: %s</font>
+KICK_MESSAGE = Tu esi UZBANINTAS. Pasitikrink konsole.
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' buvo uzbanintas ant '%s'.^n Priezastis: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' buvo uzbanintas amzinai.^n Priezastis: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' buvo uzbanintas ant '%s'.^n Priezastis: '%s'^n Adminas: %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' buvo uzbanintas amzinai.^n Priezastis: '%s'^n Adminas: %s
+FLAGG_MESS_ERROR = Zymejimas %s zaidejo nepavyko
+FLAGG_MESS = Tu pazymejai zaideja %s
+UN_FLAGG_MESS = Tu nuemei zyma nuo zaidejo %s
+UN_FLAGG_MESS_ERROR = Zymos nuemimas nuo zaidejo %s nepavyko
+FLAGGED = Stebimas(pazymetas)
+FLAG_FOR_MINUTES = Pazymetas ant %s
+FLAG_PERMANENT = Pazymetas amzinai
+FLAGGED_PLAYER = Pazymetas zaidejas(-ai): %s <%s> Priezastis: %s
+BLOCKING_DOUBLEBAN = Dvigubas banas blokuojamas zaidejui <%s>
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <laikas minutemis> <SteamID | Nickname> <Reason>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = SteamID '%s' uzbanintas sekmingai (IP irasytas). Zaidejas ismetamas.
+STEAMID_IP_BANNED_SUCCESS = Zaidejo IP uzbanintas sekmingai. Zaidejas ismetamas.
+BAN_LOG = %s<%d><%s><%s> uzbanino %s<%s> ant %s (%i minuciu). Priezastis: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> uzbanino %s<%s> Laikotarpis: Amzinas. Priezastis: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = No Players found in List!
+BAN_DISCONNECTED_PLAYER_FAILED = Banininimas nepavyko!
+BAN_DISCONNECTED_PLAYER_SUCCESS = Zaidejas uzbanintas!
+PLAYER_NOT_FOUND = Zaidejas %s nerastas
+PLAYER_NOT_BANNED = SteamID / IP %s nera uzblokuotas
+TOO_MANY_BANS = SteamID / IP %s yra %d blokuojamas ir nera galimas atblokavimui
+LOG_UNBAN = %s<%d><%s><%s> atblokuotas %s
+UNBAN_CONSOLE = %s yra atblokuotas
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans] Prisijungimas nepavyko!
+TQUERY_FAILED = [AMXBans] Query failed!
+TQUERY_ERROR = [AMXBans] Grandinin uzklausos klaida, Vieta: %d
+TQUERY_MSG = [AMXBans] Zinute: %s (%d)
+TQUERY_STATEMENT = [AMXBans] Uzklausos busena: %s
+SQL_BANMOD_ONLINE = AMXBans %s prisijunge
+SQL_LOADED_STATIC_REASONS = Duomenu bazeje priezasciu buvo nerasta. Pagrindines priezastys buvo uzkrautos vietoje ju.
+SQL_LOADED_REASON = 1 priezastis buvo uzkrauta is duomenu bazes.
+SQL_LOADED_REASONS = %d priezastys buvo uzkrautos is duomenu bazes.
+
+[es]
+
+; ---- Admin menus ----
+ADMMENU_FLAGGING = AMXBans: Marcas en jugadores
+ADMMENU_DISCONNECTED = AMXBans: Jugadores desconectados
+BANTIME_MENU = Menu de tiempos de baneo
+REASON_MENU = Menu de razones de baneo
+BAN_MENU = Menu de baneo
+FLAGGING_MENU = Marcar jugador
+BANDISCONNECTED_MENU = Los ultimos %d jugadores
+UNFLAG_PLAYER = Quitar marca
+UNFLAG_MENU = Jugador ya marcado! Opciones:
+FLAG_PLAYER_NEW = Poner nueva marca
+FLAGREASON_MENU = Menu de razones de marcar
+FLAGTIME_MENU = Menu de tiempos de marcas
+BT_BAN_KICK = Banear instantaneamente
+BT_BAN_NEXTMAP = Banear despues de este mapa
+BT_BAN_NEXTROUND = Banear despues de esta ronda
+UPDATE_MENU = Menu Actualizar (%d) Pagina %d
+NO_MENU_OPENED = No hay menu abierto
+
+; ---- Ban reasons ----
+NO_REASONS = Razones no encontradas
+REASON_1 = Cheto
+REASON_2 = Hacer el tonto
+REASON_3 = Hablar mal
+REASON_4 = Ver por la pared
+REASON_5 = Aimbot
+REASON_6 = Ver x pared + Aimbot
+REASON_7 = Campear
+USER_REASON = Razon definida por el usuario
+
+; ---- Ban and kick messages to the player ----
+ALREADY_BANNED = El jugador ya esta baneado.
+PERMANENT = permanente
+BAN_FOR_MINUTES = Banear %s
+BAN_PERMANENT = Baneo permanente
+MSG_1 = Has sido baneado de este servidor!
+MSG_2 = Razon: '%s'
+MSG_3 = Duracion: '%s'
+MSG_4 = Tu SteamID: '%s'
+MSG_5 = Tu IP: '%s'
+MSG_6 = Por el Admin: %s
+MSG_7 = Puedes protestar por tu baneo @ %s
+MSG_8 = Has sido baneado de este servidor por el Admin %s.
+MSG_9 = Estas baneado en este servidor!
+MSG_10 = Estas baneado permanentemente.
+MSG_11 = Has sido baneado al menos una vez antes.
+MSG_12 = Quedan %s restantes de tu baneo.
+MSG_13 = Nick baneado: %s
+MSG_MOTD_1 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Has sido baneado.</font><br><br><font color=^"black^">Razon: %s<br>Duracion: %s<br>SteamID: %s</font>
+MSG_MOTD_2 = <body bgcolor=#9CB3B3><font size=^"18^" color=^"red^">Has sido baneado.</font><br><br><font color=^"black^">Razon: %s<br>Duracion: %s<br>SteamID: %s<br>Admin: %s</font>
+KICK_MESSAGE = Estas BANEADO. Mira tu consola.
+
+; ---- Public announcements and chat ----
+PUBLIC_BAN_ANNOUNCE = '%s' fue baneado durante '%s'.^n Razon: '%s'
+PUBLIC_BAN_ANNOUNCE_PERM = '%s' fue baneado permanentemente.^n Razon: '%s'
+PUBLIC_BAN_ANNOUNCE_2 = '%s' fue baneado durante '%s'.^n Razon: '%s'^n Admin: %s
+PUBLIC_BAN_ANNOUNCE_2_PERM = '%s' fue baneado permanentemente.^n Razon: '%s'^n Admin: %s
+FLAGG_MESS_ERROR = Marcar a %s fallido
+FLAGG_MESS = Has marcado al jugador %s
+UN_FLAGG_MESS = Has quitado la marca de %s
+UN_FLAGG_MESS_ERROR = Error al quitar la marca de %s
+FLAGGED = Bajo observacion
+FLAG_FOR_MINUTES = Marcar durante %s
+FLAG_PERMANENT = Marcar permanentemente
+FLAGGED_PLAYER = Jugador(es) marcado(s): %s <%s> Razon: %s
+BLOCKING_DOUBLEBAN = Bloqueando doble baneo de <%s>
+
+; ---- Ban and unban commands ----
+AMX_BAN_SYNTAX = amx_ban <Tiempo en minutos> <SteamID | Nick> <Razon>
+STEAMID_BANNED_SUCCESS_IP_LOGGED = SteamID '%s' baneada correctamente (IP registrada). El jugador sera expulsado.
+STEAMID_IP_BANNED_SUCCESS = Baneada correctamente la IP del jugador. El jugador sera expulsado.
+BAN_LOG = %s<%d><%s><%s> ha baneado a %s<%s> durante %s (%i minutos). Razon: %s.
+BAN_LOG_PERM = %s<%d><%s><%s> baneo a %s<%s> Duracion: PERMANENTE. Razon: %s.
+NO_DISCONNECTED_PLAYER_IN_LIST = No se encontraron jugadores en la lista!
+BAN_DISCONNECTED_PLAYER_FAILED = Fallo al banear!
+BAN_DISCONNECTED_PLAYER_SUCCESS = El jugador ha sido baneado!
+PLAYER_NOT_FOUND = El jugador %s no se ha encontrado
+PLAYER_NOT_BANNED = La SteamID / IP %s no esta baneada.
+TOO_MANY_BANS = La SteamID / IP %s tiene %d baneos activos, no se puede banear.
+LOG_UNBAN = %s<%d><%s><%s> desbaneo a %s
+UNBAN_CONSOLE = %s ha sido desbaneado
+
+; ---- SQL, threads and system ----
+TCONNECTION_FAILED = [AMXBans] Conexion fallida!
+TQUERY_FAILED = [AMXBans] Consulta fallida!
+TQUERY_ERROR = [AMXBans] Error de consulta, Lugar: %d
+TQUERY_MSG = [AMXBans] Mensaje: %s (%d)
+TQUERY_STATEMENT = [AMXBans] Estado de la consulta: %s
+SQL_BANMOD_ONLINE = AMXBans %s esta encendido
+SQL_LOADED_STATIC_REASONS = No se encontraron razones en la base de datos. Otras razones fueron cargadas en su lugar.
+SQL_LOADED_REASON = 1 Razon cargada de la base de datos.
+SQL_LOADED_REASONS = %d Razones cargadas de la base de datos.
