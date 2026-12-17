@@ -168,24 +168,27 @@ public sql_init()
 }
 
 //////////////////////////////////////////////////////////////////
-public delayed_kick(player_id)
+public delayed_kick(task_id)
 {
-	
-	player_id-=200
-	new userid = get_user_userid(player_id)
-	new kick_message[128]
-	
-	format(kick_message,127,"%L", player_id,"KICK_MESSAGE")
+	new userid = task_id - TASKID_DELAYED_KICK;
+	new player_id = find_player("k", userid);
 
-	if ( get_pcvar_num(pcvar_debug) >= 1 )
-		log_amx("[AMXBANS DEBUG] Delayed Kick ID: <%d>", player_id)
+	// The original player may have disconnected or the slot may have been reused.
+	if (!player_id || !is_user_connected(player_id))
+		return PLUGIN_HANDLED;
 
-	server_cmd("kick #%d  %s",userid, kick_message)
-	
-	g_kicked_by_amxbans[player_id]=true
-	g_being_banned[player_id] = false
-	
-	return PLUGIN_CONTINUE
+	new kick_message[128];
+	format(kick_message, charsmax(kick_message), "%L", player_id, "KICK_MESSAGE");
+
+	if (get_pcvar_num(pcvar_debug) >= 1)
+		log_amx("[AMXBANS DEBUG] Delayed Kick UserID: <%d> | Player: <%d>", userid, player_id);
+
+	server_cmd("kick #%d %s", userid, kick_message);
+
+	g_kicked_by_amxbans[player_id] = true;
+	g_being_banned[player_id] = false;
+
+	return PLUGIN_HANDLED;
 }
 
 public event_new_round()
