@@ -105,6 +105,7 @@ new Handle:g_SqlX;
 new g_dbPrefix[32];
 
 new Float:kick_delay = 10.0; //motd_delay from DB
+#define TASKID_DELAYED_KICK 1000
 
 /*****************************/
 
@@ -243,8 +244,15 @@ public fetchReasons_(failstate, Handle:query, error[], errnum, data[], size)
 {
 	if (failstate) {
 		new szQuery[256]
-		MySqlX_ThreadError( szQuery, error, errnum, failstate, 5 )
+		SQL_GetQueryString(query, szQuery, charsmax(szQuery))
+		MySqlX_ThreadError(szQuery, error, errnum, failstate, 5)
+		return PLUGIN_HANDLED
 	}
+
+	// A manual reload must replace the previous reason list, not append to it.
+	ArrayClear(g_banReasons)
+	ArrayClear(g_banReasons_Bantime)
+
 	new aNum
 	if (!SQL_NumResults(query)) {
 		server_print("[AMXBans] %L",LANG_SERVER,"NO_REASONS")
@@ -418,8 +426,13 @@ public check_player_(failstate, Handle:query, error[], errnum, data[], size) {
 		
 		add_kick_to_db(bid)
 		
-		id+=200
-		set_task(3.5,"delayed_kick",id)
+		new userid = get_user_userid(id);
+		if (userid)
+		{
+			new taskid = userid + TASKID_DELAYED_KICK;
+			remove_task(taskid);
+			set_task(3.5, "delayed_kick", taskid);
+		}
 
 		return PLUGIN_HANDLED
 	} else {
@@ -488,52 +501,77 @@ check_flagged(id)
 public _check_flagged(failstate, Handle:query, error[], errnum, data[], size)
 {
 	new id = data[0];
-	
-	if(failstate)
+
+	if (failstate)
 	{
 		new szQuery[256];
+		SQL_GetQueryString(query, szQuery, charsmax(szQuery));
 		MySqlX_ThreadError(szQuery, error, errnum, failstate, 40);
 		return PLUGIN_HANDLED;
 	}
-	
-	if(!SQL_NumResults(query))
+
+	if (!is_user_connected(id))
 		return PLUGIN_HANDLED;
-	
-	new length, reason[128], created, fid, bool:flagged;
-	new cur_time = get_systime();
-	
-	while(SQL_MoreResults(query))
+
+	if (!SQL_NumResults(query))
+		return PLUGIN_HANDLED;
+
+	new length, reason[128], created, fid;
+	new bool:flagged, bool:permanent;
+	new current_time = get_systime();
+	new best_expiry, best_length;
+	new best_reason[128];
+
+	while (SQL_MoreResults(query))
 	{
 		fid = SQL_ReadResult(query, 0);
 		SQL_ReadResult(query, 1, reason, charsmax(reason));
 		created = SQL_ReadResult(query, 2);
 		length = SQL_ReadResult(query, 3);
-		
-		if(created + length * 60 > cur_time)
+
+		// A zero-length flag is permanent in the flagging menu and forward API.
+		if (length == 0)
 		{
 			flagged = true;
+			permanent = true;
+			best_length = 0;
+			copy(best_reason, charsmax(best_reason), reason);
 		}
 		else
 		{
-			remove_flagged(fid);
+			new expiry = created + length * 60;
+			if (expiry > current_time)
+			{
+				// Keep the active flag that remains in force the longest.
+				if (!permanent && (!flagged || expiry > best_expiry))
+				{
+					flagged = true;
+					best_expiry = expiry;
+					best_length = length;
+					copy(best_reason, charsmax(best_reason), reason);
+				}
+			}
+			else
+			{
+				remove_flagged(fid);
+			}
 		}
-		
+
 		SQL_NextRow(query);
 	}
-	
-	if(!flagged)
+
+	if (!flagged)
 		return PLUGIN_HANDLED;
-	
-	//the last result contains the longest flagg time, using this of course
-	
-	g_flaggedTime[id] = length;
-	copy(g_flaggedReason[id], charsmax(g_flaggedReason[]), reason);
-	
-	if(!g_being_flagged[id])
+
+	g_flaggedTime[id] = best_length;
+	copy(g_flaggedReason[id], charsmax(g_flaggedReason[]), best_reason);
+
+	if (!g_being_flagged[id])
 	{
 		new ret;
-		ExecuteForward(MFHandle[Player_Flagged], ret, id, (g_flaggedTime[id] * 60), g_flaggedReason[id]);
+		ExecuteForward(MFHandle[Player_Flagged], ret, id, (best_length * 60), g_flaggedReason[id]);
 	}
+
 	g_being_flagged[id] = true;
 	return PLUGIN_HANDLED;
 }
@@ -1866,8 +1904,13 @@ public _select_amxbans_motd(failstate, Handle:query, error[], errnum, data[], si
 		log_amx("[AMXBans cmdBan function 6.1] select_motd without result: %d, Bid: %d", player, bid)
 		
 		if(player && is_user_connected(player)) {
-			new pid=player+200
-			set_task(kick_delay, "delayed_kick", pid)
+			new userid = get_user_userid(player);
+			if (userid)
+			{
+				new taskid = userid + TASKID_DELAYED_KICK;
+				remove_task(taskid);
+				set_task(kick_delay, "delayed_kick", taskid);
+			}
 		}
 		return PLUGIN_HANDLED
 		//copy(amxban_motd_url,256, "0")	
@@ -1990,8 +2033,13 @@ public _select_amxbans_motd(failstate, Handle:query, error[], errnum, data[], si
 			//add(motdTitle,255,PLUGINVERSION,0)
 			show_motd(player, msg, motdTitle)
 			
-			new pid=player+200
-			set_task(kick_delay, "delayed_kick", pid)
+			new userid = get_user_userid(player);
+			if (userid)
+			{
+				new taskid = userid + TASKID_DELAYED_KICK;
+				remove_task(taskid);
+				set_task(kick_delay, "delayed_kick", taskid);
+			}
 		}
 	} else { /* The player was not found in server */
 		if (serverCmd)
